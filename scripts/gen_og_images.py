@@ -67,6 +67,10 @@ IMAGES = {
         "title": "AI Visibility Audit",
         "subtitle": "36 buyer questions · 2 engines · 3 ranked fixes · $49",
     },
+    "mcp-private-report": {
+        "title": "MCP Private Report",
+        "subtitle": "Your config · exact failure point · 3 ranked fixes · $19",
+    },
 }
 
 

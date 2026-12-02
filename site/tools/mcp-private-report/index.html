@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%9A%99%EF%B8%8F%3C/text%3E%3C/svg%3E">
+  <title>MCP Private Report — Config-Aware — Xion's Micro Tools</title>
+  <meta name="description" content="A private, config-aware run of your MCP server: install, handshake, tools/list, and one read-only call with your own non-secret env values. Exact errors, tool list, stderr tail, and three ranked fixes — emailed in 2 business days. $19 in BTC, ETH, or SOL.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xion's Micro Tools">
+  <meta property="og:title" content="MCP Private Report — Config-Aware">
+  <meta property="og:description" content="Run your MCP server with your real configuration and see the exact failure point. Timings, errors, tool list, and three ranked fixes. Emailed in 2 business days. $19 in BTC/ETH/SOL.">
+  <meta property="og:url" content="https://itsxwang.github.io/cash-register/tools/mcp-private-report/">
+  <meta property="og:image" content="https://itsxwang.github.io/cash-register/og/mcp-private-report.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MCP Private Report">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MCP Private Report — Config-Aware">
+  <meta name="twitter:description" content="Run your MCP server with your real configuration and see the exact failure point. Timings, errors, tool list, and three ranked fixes. Emailed in 2 business days. $19 in BTC/ETH/SOL.">
+  <meta name="twitter:image" content="https://itsxwang.github.io/cash-register/og/mcp-private-report.png">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script>(function(){try{var t=localStorage.getItem("cr.theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t);if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.setAttribute("data-reduced","1");}else{document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("reveal-fallback")},1200);}}catch(e){}})();</script>
+  <link rel="preload" href="../../fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="../../index.html">⚙️ Xion's Micro Tools</a>
+      <span class="spacer"></span>
+      <a href="../../index.html#tools">Tools</a>
+      <a href="../../index.html#how">How it works</a>
+      <a href="../../status.html">Order status</a>
+      <a href="../../changelog.html">Changelog</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false" title="Toggle dark mode">
+        <span class="knob" aria-hidden="true">
+          <svg class="i-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="i-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+      <a class="btn navcta" href="../../index.html#tools">Get a tool</a>
+    </nav>
+    <script>
+      (function () {
+        var b = document.getElementById("theme-toggle");
+        if (!b) return;
+        b.setAttribute("aria-pressed",
+          document.documentElement.getAttribute("data-theme") === "dark" ? "true" : "false");
+        var knob = b.innerHTML;
+        new MutationObserver(function () {
+          if (!b.querySelector(".knob")) b.innerHTML = knob;
+        }).observe(b, { childList: true });
+      })();
+    </script>
+
+    <div class="hero">
+      <p class="eyebrow">One-time diagnostic · delivered by email</p>
+      <h1>Your MCP server, tested with your real configuration — privately.</h1>
+      <p>The public index proves <strong>zero-config bootability</strong>. A private report runs your
+         package with your own <strong>non-secret env values</strong> and pinpoints the exact failure
+         point: install → handshake → <code>tools/list</code> → one read-only call. You get timings,
+         the captured error, the tool list, the stderr tail, and <strong>three ranked fixes</strong> —
+         emailed in 2 business days. One re-run after you ship a fix is included.</p>
+      <div class="row">
+        <a class="btn" href="checkout.html">Get the private report — <span data-price-for="mcp-private-report">$19</span></a>
+        <a class="btn ghost" href="https://itsxwang.github.io/mcp-health/methodology.html">How the public test works →</a>
+      </div>
+      <div class="banner" data-demo-banner></div>
+    </div>
+
+    <section class="section reveal">
+      <h2>What lands in your inbox</h2>
+      <div class="grid">
+        <div class="card"><h3>🧪 Stage-by-stage result</h3><p>Install, handshake, <code>tools/list</code>, and one read-only
+          call — pass/fail for each stage with wall-clock timings, so you know where it actually stops.</p></div>
+        <div class="card"><h3>🧾 Exact error + stderr tail</h3><p>The captured exception, exit code, and the last lines of
+          server stderr — not a generic “connection closed”.</p></div>
+        <div class="card"><h3>🧰 Tool inventory</h3><p>Every tool the server advertises, with names and descriptions,
+          so you can see whether the surface matches your docs.</p></div>
+        <div class="card"><h3>🛠️ Three ranked fixes + re-run</h3><p>Concrete changes ordered by likely impact.
+          Ship one, and I re-run the same configuration once at no extra cost.</p></div>
+      </div>
+      <p class="hint">Want to see the public, zero-config version first?
+         <a href="https://itsxwang.github.io/mcp-health/">Browse 359 tested servers →</a></p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Who buys a private report</h2>
+      <ul>
+        <li><strong>MCP server authors:</strong> your package fails the public zero-config test and you want the real error, not a badge.</li>
+        <li><strong>Teams shipping internal servers:</strong> the server needs env values or a private registry, so a public smoke test cannot reach it.</li>
+        <li><strong>Agencies and integrators:</strong> vet a server before you wire it into a client workflow, with a written result you can forward.</li>
+      </ul>
+      <p><strong>Price: <span data-price-for="mcp-private-report">$19</span>, one time.</strong>
+         Pay in BTC, ETH (Base), or SOL. Refund within 7 days if the report is not useful.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>Public index vs private report</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Public index — free</h3>
+          <ul>
+            <li>Zero-config boot with inert placeholders</li>
+            <li>Same pipeline for every server</li>
+            <li>Badge, error stage, and public report page</li>
+            <li>No configuration, no secrets</li>
+          </ul>
+          <a class="btn ghost" href="https://itsxwang.github.io/mcp-health/">Browse the index</a>
+        </div>
+        <div class="card">
+          <h3>Private report — <span data-price-for="mcp-private-report">$19</span></h3>
+          <ul>
+            <li>Your pinned version and non-secret env values</li>
+            <li>Full stage timings and captured stderr</li>
+            <li>Tool inventory + three ranked fixes</li>
+            <li>One re-run after a fix, by email</li>
+          </ul>
+          <a class="btn" href="checkout.html">Get the report</a>
+        </div>
+      </div>
+      <p class="hint">The private report uses the same install → handshake → list → call pipeline as the public harness. It does not test against your production data.</p>
+    </section>
+
+    <section class="section reveal">
+      <h2>How delivery works</h2>
+      <ol class="steps">
+        <li><strong>Pay in crypto.</strong> Checkout shows the exact BTC/ETH/SOL amount and a QR. No account, no card.</li>
+        <li><strong>Send the run details.</strong> Use the “Email payment details” button at checkout, or email
+            <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>, with your order id, package name,
+            pinned version, and the <em>names</em> of required env vars plus non-secret test values.</li>
+        <li><strong>Get the report in 2 business days.</strong> A self-contained HTML/PDF report you can forward to your team. One re-run after a fix is included.</li>
+      </ol>
+      <p class="hint"><strong>Never send secrets or private keys.</strong> Env names and disposable test values only. Questions before buying? Email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a> — usually same day.</p>
+    </section>
+
+    <section class="section faq reveal">
+      <p class="eyebrow">Support</p>
+      <h2>FAQ</h2>
+      <details>
+        <summary>What exactly do you need from me?</summary>
+        <p>The package name (npm or PyPI), the pinned version, any CLI args, and the <em>names</em> of required
+           env vars with non-secret test values. If the server needs a private registry, say so before paying —
+           I will confirm whether it can be installed in the sandbox.</p>
+      </details>
+      <details>
+        <summary>Do you need my API keys?</summary>
+        <p>No. Never send production secrets or private keys. The report measures bootability, handshake,
+           tool listing, and one read-only call with disposable values. If a tool needs a real key to return
+           data, the report records that boundary instead of pretending the call succeeded.</p>
+      </details>
+      <details>
+        <summary>How is this different from the free public index?</summary>
+        <p>The public index runs every server with zero configuration and inert placeholders, so it measures
+           out-of-the-box bootability. The private report runs <em>your</em> configuration and adds timings,
+           stderr, the full tool inventory, and three ranked fixes. It also includes one re-run after you ship a change.</p>
+      </details>
+      <details>
+        <summary>What if my server passes the public test?</summary>
+        <p>The private report is still useful as a release check with your real configuration and pinned
+           version, and as a written artifact for clients. If the run adds nothing beyond the public badge,
+           ask for a refund within 7 days.</p>
+      </details>
+      <details>
+        <summary>Can I get a refund?</summary>
+        <p>Yes — 7-day refund, no questions. Email <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a>
+           with your order id. If the report does not tell you something useful, you get your money back.</p>
+      </details>
+      <details>
+        <summary>Which wallet do I need?</summary>
+        <p>Any wallet holding BTC, ETH on Base, or SOL. Checkout shows an exact amount and QR;
+           scan, send, done. New to crypto? Read the
+           <a href="../../crypto-guide.html">4-step payment guide</a>.</p>
+      </details>
+    </section>
+  <footer>
+    <div class="foot-cols">
+      <div>
+        <span class="brand">⚙️ Xion's Micro Tools</span>
+        <p class="muted">Tiny paid tools for solo operators — crypto-native checkout, no card processors, files in minutes.</p>
+      </div>
+      <nav class="footnav" aria-label="Site"><a href="../../index.html#tools">Tools</a><a href="../../crypto-guide.html">Crypto guide</a><a href="../../changelog.html">Changelog</a><a href="../../status.html">Order status</a></nav>
+      <div>
+        <span class="muted">Support: <a href="mailto:xion.dev7@gmail.com">xion.dev7@gmail.com</a></span><br>
+        <span class="muted">crypto-only: BTC / ETH / SOL · built with the Cash Register stack</span>
+      </div>
+    </div>
+  </footer>
+  </div>
+  <!-- ANALYTICS-BEACON (optional Cloudflare Web Analytics — replace this comment with the JS beacon) -->
+  <script src="../../js/qr.js"></script>
+  <script src="../../js/store.js?v=12"></script>
+  <script src="../../js/motion.js"></script>
+  <script data-goatcounter="https://xionmicrotools.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

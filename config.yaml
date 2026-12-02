@@ -120,6 +120,18 @@ tools:
     checkout: "/tools/citation-monitor-agency/checkout.html"
     delivery_note: "3 brand digests delivered by email every Monday (agent-run); per-brand sections; first report within 7 days of payment."
 
+  mcp-private-report:
+    name: "MCP Private Report — Config-Aware"
+    blurb: "A private, config-aware run of your MCP server: install → handshake → tools/list → one read-only call, with timings, the exact captured error, the tool list, stderr tail, and three ranked fixes — emailed in 2 business days."
+    price_usd: 19
+    chains: [eth, sol, btc]
+    default_chain: eth
+    delivery: email
+    billing: one-off
+    landing: "/tools/mcp-private-report/"
+    checkout: "/tools/mcp-private-report/checkout.html"
+    delivery_note: "Delivered by email within 2 business days. After checkout, reply with the package name, pinned version, and non-secret env names — never send secrets or private keys."
+
   citation-audit-once:
     name: "AI Visibility Audit — One-Time (36 questions)"
     blurb: "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted sources, and three ranked fixes — emailed as a self-contained HTML report in 3 business days."

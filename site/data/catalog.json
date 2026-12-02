@@ -27,10 +27,10 @@
   },
   "fx": {
     "usd_btc": 1.6584297986666225e-05,
-    "usd_eth": 0.0005920487848198692,
-    "usd_sol": 0.01363884342607747,
+    "usd_eth": 0.0005930318754633062,
+    "usd_sol": 0.013657470636438131,
     "source": "live",
-    "updated_at": "2026-12-02T08:20:03Z"
+    "updated_at": "2026-12-02T08:23:13Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -108,6 +108,21 @@
       "billing": "monthly",
       "delivery_note": "3 brand digests delivered by email every Monday (agent-run); per-brand sections; first report within 7 days of payment."
     },
+    "mcp-private-report": {
+      "name": "MCP Private Report \u2014 Config-Aware",
+      "blurb": "A private, config-aware run of your MCP server: install \u2192 handshake \u2192 tools/list \u2192 one read-only call, with timings, the exact captured error, the tool list, stderr tail, and three ranked fixes \u2014 emailed in 2 business days.",
+      "price_usd": 19,
+      "chains": [
+        "eth",
+        "sol",
+        "btc"
+      ],
+      "landing": "/tools/mcp-private-report/",
+      "checkout": "/tools/mcp-private-report/checkout.html",
+      "delivery": "email",
+      "billing": "one-off",
+      "delivery_note": "Delivered by email within 2 business days. After checkout, reply with the package name, pinned version, and non-secret env names \u2014 never send secrets or private keys."
+    },
     "citation-audit-once": {
       "name": "AI Visibility Audit \u2014 One-Time (36 questions)",
       "blurb": "A one-time 36-question AI visibility audit across two engines: exact answers, competitor gaps, quoted sources, and three ranked fixes \u2014 emailed as a self-contained HTML report in 3 business days.",
@@ -131,5 +146,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2026-12-02T08:20:03Z"
+  "generated_at": "2026-12-02T08:23:13Z"
 }
