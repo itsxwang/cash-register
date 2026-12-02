@@ -271,19 +271,27 @@
         "<p class='muted'>" + esc(o.tool.name) + " — " + money(o.price_usd) + "</p>" +
         (o.status === "paid" && o.tool.delivery === "email"
           ? "<div class='panel'><h3>You're in. " +
-            (o.tool.billing === "monthly" ? "Your digest starts now." : "Your audit is queued.") + "</h3>" +
+            (o.tool.billing === "monthly" ? "Your digest starts now." :
+             o.tool.id === "mcp-private-report" ? "Your report is queued." : "Your audit is queued.") + "</h3>" +
             "<p>Email <a href='mailto:" + esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "'>" +
             esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "</a> with your order id and:</p>" +
-            "<ul><li>the product or brand URL to track,</li>" +
-            "<li>3–5 competitor names,</li>" +
-            "<li>the inbox that should receive the " +
-            (o.tool.billing === "monthly" ? "digest" : "report") + ".</li></ul>" +
+            (o.tool.id === "mcp-private-report"
+              ? "<ul><li>the package name and pinned version,</li>" +
+                "<li>required env names and non-secret test values,</li>" +
+                "<li>the inbox that should receive the report.</li></ul>"
+              : "<ul><li>the product or brand URL to track,</li>" +
+                "<li>3–5 competitor names,</li>" +
+                "<li>the inbox that should receive the " +
+                (o.tool.billing === "monthly" ? "digest" : "report") + ".</li></ul>") +
             "<p class='hint'>" +
-            (o.tool.billing === "monthly"
-              ? "First digest within 7 days, then every Monday. "
-              : "Your audit is delivered within 3 business days. ") +
-            "Order " + esc(o.order_id) + " is your receipt" +
-            (o.tool.delivery_note ? " — " + esc(o.tool.delivery_note).replace(/\.$/, "") : "") + ".</p></div>"
+            (o.tool.id === "mcp-private-report"
+              ? esc(o.tool.delivery_note || "Delivered by email within 2 business days.")
+              : (o.tool.billing === "monthly"
+                  ? "First digest within 7 days, then every Monday. "
+                  : "Your audit is delivered within 3 business days. ") +
+                "Order " + esc(o.order_id) + " is your receipt" +
+                (o.tool.delivery_note ? " — " + esc(o.tool.delivery_note).replace(/\.$/, "") : "") + ".") +
+            "</p></div>"
           : o.status === "paid" && o.download
           ? "<div class='panel'><h3>You're in. Download:</h3>" +
             "<a class='btn' id='dl' href='" + esc(abs(o.download.url)) + "'>Download " + esc(o.tool.name) + "</a>" +
@@ -346,10 +354,15 @@
       (tool.delivery === "email"
         ? "<p class='hint'><strong>After payment:</strong> use the “Email payment details” button in the “Already paid?” panel below, or email " +
           "<a href='mailto:" + esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "'>" +
-          esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "</a>, with your order id, product URL and 3–5 competitors. " +
+          esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "</a>, with your order id and " +
+          (tool.id === "mcp-private-report"
+            ? "the package name, pinned version, and non-secret env names/values. "
+            : "your product URL and 3–5 competitors. ") +
           (tool.billing === "monthly"
             ? "First digest within 7 days, then every Monday."
-            : "Your one-time audit is delivered within 3 business days.") + "</p>"
+            : tool.id === "mcp-private-report"
+              ? "Your report is delivered within 2 business days."
+              : "Your one-time audit is delivered within 3 business days.") + "</p>"
         : "") +
       "</div><div class='qrbox'><div class='qr' id='qrhost'></div><p class='hint'>scan with your wallet</p></div></div>" +
       (tool.id === "citation-audit-once"
@@ -413,6 +426,7 @@
     wireCopyButtons();
     wireIvePaid({
       order_id: orderId, tool: tool, chain: state.chain,
+      chain_text: function () { return state.chain; },
       amount_text: function () { return state.amountText; },
       self_serve: true
     });
@@ -436,10 +450,11 @@
   }
 
   function reportText(o, amt, tx) {
+    function val(v) { return typeof v === "function" ? v() : (v || ""); }
     return "ORDER REPORT\n" +
       "tool: " + o.tool.name + "\n" +
       "order id: " + o.order_id + "\n" +
-      (o.self_serve ? "chain: " + (o.chain || "") + "\n" : "chain: " + (o.chain || "") + "\n") +
+      "chain: " + val(o.chain_text || o.chain) + "\n" +
       "amount sent: " + (amt || (o.amount_text ? o.amount_text() : "")) + "\n" +
       "txid: " + (tx || "(not provided)") + "\n" +
       "memo used: " + o.order_id + "\n";
@@ -528,7 +543,9 @@
         { key: "download", label: emailDelivery
             ? (o.tool.billing === "monthly"
                 ? "First digest queued (email within 7 days)"
-                : "Audit queued (email within 3 business days)")
+                : o.tool.id === "mcp-private-report"
+                  ? "Report queued (email within 2 business days)"
+                  : "Audit queued (email within 3 business days)")
             : "Download link unlocked",
           done: o.status === "paid" || o.status === "delivered" }
       ];
@@ -579,17 +596,23 @@
         root.innerHTML = "<h2 class='mt0'>Delivery — " + esc(o.tool.name) + "</h2>" +
           "<p class='muted'>Order " + esc(o.order_id) + " · " +
           esc(o.tool.delivery_note || "Delivered by email") + "</p>" +
-          "<div class='panel'><h3>Next step: send your tracking details</h3>" +
+          "<div class='panel'><h3>Next step: send your details</h3>" +
           "<p>Email <a href='mailto:xion.dev7@gmail.com'>xion.dev7@gmail.com</a> " +
           "with your order id and:</p>" +
-          "<ul><li>the product or brand URL to track,</li>" +
-          "<li>3–5 competitor names,</li>" +
-          "<li>the inbox that should receive the " +
-          (o.tool.billing === "monthly" ? "digest" : "report") + ".</li></ul>" +
+          (o.tool.id === "mcp-private-report"
+            ? "<ul><li>the package name and pinned version,</li>" +
+              "<li>required env names and non-secret test values,</li>" +
+              "<li>the inbox that should receive the report.</li></ul>"
+            : "<ul><li>the product or brand URL to track,</li>" +
+              "<li>3–5 competitor names,</li>" +
+              "<li>the inbox that should receive the " +
+              (o.tool.billing === "monthly" ? "digest" : "report") + ".</li></ul>") +
           "<p class='hint'>" +
-          (o.tool.billing === "monthly"
-            ? "First digest within 7 days, then every Monday. "
-            : "Your audit is delivered within 3 business days. ") +
+          (o.tool.id === "mcp-private-report"
+            ? "Delivered by email within 2 business days. "
+            : o.tool.billing === "monthly"
+              ? "First digest within 7 days, then every Monday. "
+              : "Your audit is delivered within 3 business days. ") +
           "Order " + esc(o.order_id) + " is your receipt.</p></div>" +
           "<p><a class='btn ghost' href='" + esc(abs(o.status_url)) + "'>Check status →</a></p>";
         return;
