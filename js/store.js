@@ -102,6 +102,12 @@
       bullets: ["36 real buyer questions, 2 engines",
                 "Exact answers + competitor gap table",
                 "3 ranked fixes, delivered in 3 days"]
+    },
+    "mcp-private-report": {
+      headline: "Your MCP server, tested with your real config",
+      bullets: ["Install → handshake → list → one call",
+                "Exact error, stderr tail, tool inventory",
+                "3 ranked fixes + one re-run, 2 days"]
     }
   };
 
