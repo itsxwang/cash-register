@@ -380,6 +380,7 @@
       "— write it down, you'll use it on the <a href='" + abs("/status.html") + "'>status page</a>.</p>";
 
     var state = { chain: chains[0] };
+    var refreshPaid = null;
     function refresh() {
       var c = $("#chainpick input:checked") ? $("#chainpick input:checked").value : chains[0];
       state.chain = c;
@@ -416,6 +417,7 @@
         : "";
       makeQR(paymentUri(c, ch, amountCrypto || 0, rawUnits || 0, memo), $("#qrhost"));
       state.amountText = amtText;
+      if (refreshPaid) refreshPaid();
     }
     refresh();
     $("#chainpick").addEventListener("change", refresh);
@@ -424,8 +426,9 @@
     });
 
     wireCopyButtons();
-    wireIvePaid({
-      order_id: orderId, tool: tool, chain: state.chain,
+    refreshPaid = wireIvePaid({
+      order_id_text: function () { return orderId; },
+      tool: tool, chain: state.chain,
       chain_text: function () { return state.chain; },
       amount_text: function () { return state.amountText; },
       self_serve: true
@@ -451,18 +454,19 @@
 
   function reportText(o, amt, tx) {
     function val(v) { return typeof v === "function" ? v() : (v || ""); }
+    var oid = val(o.order_id_text || o.order_id);
     return "ORDER REPORT\n" +
       "tool: " + o.tool.name + "\n" +
-      "order id: " + o.order_id + "\n" +
+      "order id: " + oid + "\n" +
       "chain: " + val(o.chain_text || o.chain) + "\n" +
       "amount sent: " + (amt || (o.amount_text ? o.amount_text() : "")) + "\n" +
       "txid: " + (tx || "(not provided)") + "\n" +
-      "memo used: " + o.order_id + "\n";
+      "memo used: " + oid + "\n";
   }
 
   function wireIvePaid(o) {
     var box = $("#ivepaid");
-    if (!box) return;
+    if (!box) return null;
     var mailto = $("#mailto"), cp = $("#copyreport");
     var founderEmail = null;
     catalog().then(function (cat) {
@@ -471,6 +475,9 @@
       refreshLinks();
     });
 
+    function currentId() {
+      return typeof o.order_id_text === "function" ? o.order_id_text() : o.order_id;
+    }
     function body() {
       var amt = $("#paidamt") ? $("#paidamt").value : "";
       var tx = $("#paidtx") ? $("#paidtx").value : "";
@@ -479,7 +486,7 @@
     function refreshLinks() {
       var b = body();
       if (mailto) mailto.href = "mailto:" + (founderEmail || "") +
-        "?subject=" + encodeURIComponent("Payment report — order " + o.order_id) +
+        "?subject=" + encodeURIComponent("Payment report — order " + currentId()) +
         "&body=" + encodeURIComponent(b);
     }
     ["#paidamt", "#paidtx"].forEach(function (sel) {
@@ -491,9 +498,10 @@
     // remember order locally for the status page
     try {
       var mine = JSON.parse(localStorage.getItem("cr.myorders") || "[]");
-      mine.unshift({ id: o.order_id, tool: o.tool.name, at: new Date().toISOString() });
+      mine.unshift({ id: currentId(), tool: o.tool.name, at: new Date().toISOString() });
       localStorage.setItem("cr.myorders", JSON.stringify(mine.slice(0, 20)));
     } catch (e) {}
+    return refreshLinks;
   }
 
   function wireCopyButtons() {
