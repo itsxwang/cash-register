@@ -30,6 +30,9 @@ PY
   export GITHUB_TOKEN
 fi
 
+# publish_issue() needs the repo slug; Actions sets this automatically.
+export GITHUB_REPOSITORY="${GITHUB_REPOSITORY:-itsxwang/cash-register}"
+
 mkdir -p ops
 {
   echo "=== $(date -u +%FT%TZ) local ops run ==="

@@ -337,7 +337,7 @@ def scan_mcp_leads(state: dict) -> list[dict]:
                 continue
             title = (it.get("title") or "").lower()
             blob = f"{title} {it.get('body') or ''}".lower()
-            if re.search(r"acceptance criteria|\bepic\b|roadmap|benchmark|verification|dream cycle|security review|evals?:|^test:|^ci:|refactor|migration", title):
+            if re.search(r"acceptance criteria|\bepic\b|roadmap|benchmark|verification|dream cycle|security review|evals?:|^test:|^ci:|refactor|migration|automated|sealmark|smoke test|test run", title):
                 continue
             help_signal = re.search(
                 r"setup fail|setup failed|install(?:ation)? fail|failed to install|npx|not working|doesn.t work|"
@@ -456,24 +456,27 @@ def gemini_score(items: list[dict]) -> dict[str, dict]:
             "responseMimeType": "application/json",
         },
     }
-    url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent"
-    try:
-        data = http_post_json(url, body, headers={"x-goog-api-key": key}, timeout=60)
-        text = data["candidates"][0]["content"]["parts"][0]["text"]
-        text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
-        parsed = json.loads(text)
-        out = {}
-        for row in parsed if isinstance(parsed, list) else []:
-            if isinstance(row, dict) and row.get("id"):
-                out[str(row["id"])] = {
-                    "score": float(row.get("score") or 0),
-                    "reason": str(row.get("reason") or "")[:160],
-                    "pitch": str(row.get("pitch") or "")[:280],
-                }
-        return out
-    except Exception as exc:  # noqa: BLE001
-        print(f"[score] gemini failed: {exc}", file=sys.stderr)
-        return {}
+    url_base = "https://generativelanguage.googleapis.com/v1beta/models/"
+    for model in ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-flash-lite-latest"):
+        try:
+            data = http_post_json(url_base + model + ":generateContent", body,
+                                  headers={"x-goog-api-key": key}, timeout=60)
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            text = re.sub(r"^```(?:json)?|```$", "", text.strip(), flags=re.M).strip()
+            parsed = json.loads(text)
+            out = {}
+            for row in parsed if isinstance(parsed, list) else []:
+                if isinstance(row, dict) and row.get("id"):
+                    out[str(row["id"])] = {
+                        "score": float(row.get("score") or 0),
+                        "reason": str(row.get("reason") or "")[:160],
+                        "pitch": str(row.get("pitch") or "")[:280],
+                    }
+            if out:
+                return out
+        except Exception as exc:  # noqa: BLE001
+            print(f"[score] {model} failed: {exc}", file=sys.stderr)
+    return {}
 
 
 # ---------------------------------------------------------------------------
