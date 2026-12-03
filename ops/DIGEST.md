@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-03T13:07:44Z
+# Ops digest — 2026-12-03T14:07:19Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 3.0/10
-- Superteam · $500 USDC · due 2026-12-24 · 33 submissions/comments
+- Superteam · $500 USDC · due 2026-12-24 · 34 submissions/comments
 - Why: Autonomous capital agent setup is complex and takes more than 3 days.
 - Draft first line: Looking for robust Python automation or agent integrations? I build reliable pipelines and perform strict API testing.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
@@ -28,14 +28,14 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 4. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 409 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 410 submissions/comments
 - Why: Explicitly requests video, animation, and heavy writing which is out of scope.
 - Draft first line: I specialize in technical documentation, data scripts, and core system audits rather than general video content creation.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ### 5. [The PumpCat Ticket Hunt](https://superteam.fun/earn/listing/the-pumpcat-ticket-hunt) — 1.0/10
-- Superteam · $80 USDC · due 2026-12-04 · 26 submissions/comments
+- Superteam · $80 USDC · due 2026-12-04 · 28 submissions/comments
 - Why: Involves playing games and tracking ticket hunts instead of engineering.
 - Draft first line: I specialize in automated data collection, testing, and backend development rather than user-side app testing.
 - Application questions: After your free ticket, what stopped you buying one more try? A no money, B did not trust  | Why that letter? One line. What would make you buy a try next time?
@@ -43,11 +43,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5246: pair-programming skill documents `pair config`, `pair profile` and a `pair-config.json` th](https://github.com/ruvnet/ruflo/issues/5246) — 8.5/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Directly relates to MCP core components and CLI tool configurations that fit rapid debugging.
-- Draft comment: Noticed your issue with ruflo pair config docs. I run an MCP audit service that quickly resolves Node CLI bugs and missing configurations. Want me to check it out?
-- Open: https://github.com/ruvnet/ruflo/issues/5246
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -63,4 +59,4 @@
 
 ## Next action
 
-No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
+No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
