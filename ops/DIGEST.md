@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-03T09:47:42Z
+# Ops digest — 2026-12-03T09:48:48Z
 
 ## Money status
 
@@ -41,23 +41,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [mksglu/context-mode #1429: setup FAIL: run (9752eb62a684)](https://github.com/mksglu/context-mode/issues/1429) — 4.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Stale setup lockfile preventing execution; easily resolved by manual deletion, low commercial intent.
-- Draft comment: Remove the stale lock file manually using `rm ~/.context-mode/setup.lock` and rerun your setup command.
-- Open: https://github.com/mksglu/context-mode/issues/1429
-
-### 2. [mksglu/context-mode #1432: setup FAIL: copilot-cli (6a8c7eef6531)](https://github.com/mksglu/context-mode/issues/1432) — 3.5/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Path resolution failure for copilot-cli setup; minor config issue, low conversion potential.
-- Draft comment: The absolute node path in the copilot mcp add command failed. Verify your nvm path or use a global node binary.
-- Open: https://github.com/mksglu/context-mode/issues/1432
-
-### 3. [mksglu/context-mode #1434: setup FAIL: claude-code (9cf48b7d65d3)](https://github.com/mksglu/context-mode/issues/1434) — 3.0/10
-- mksglu/context-mode · 34,118 stars · our test stage: handshake
-- Why: Standard version mismatch error in GitHub issue; unlikely to convert to paid audit.
-- Draft comment: Update your installed package via `claude plugin update context-mode@context-mode` to match Claude Code's version requirements.
-- Open: https://github.com/mksglu/context-mode/issues/1434
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -65,7 +49,7 @@
 - CryptoJobs: 0
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 3
+- MCP leads: 1
 
 ## Human-only
 
