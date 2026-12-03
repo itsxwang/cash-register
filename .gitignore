@@ -10,3 +10,6 @@ site/data/orders/*
 __pycache__/
 *.pyc
 .DS_Store
+
+# ops worker local log
+ops/cron.log
