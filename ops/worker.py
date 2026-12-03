@@ -240,6 +240,11 @@ def scan_github_bounties() -> list[dict]:
         title = it.get("title") or ""
         body = it.get("body") or ""
         blob = f"{title} {body}".lower()
+        url = it.get("html_url") or ""
+        if "bounty-plaza" in url or "conformance mirror" in blob or "settlement rail" in blob:
+            continue
+        if re.search(r"\busdc\b|\busdt\b|stablecoin", blob):
+            continue
         if re.search(r"credit|credits|karma|points|testnet token", blob):
             continue
         amounts = [int(x) for x in re.findall(r"\$\s?([0-9][0-9,]{1,6})", f"{title} {body}")]
