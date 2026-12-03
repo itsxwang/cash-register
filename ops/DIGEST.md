@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-03T09:43:37Z
+# Ops digest — 2026-12-03T09:47:01Z
 
 ## Money status
 
@@ -41,11 +41,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [onehumanbeing/esp32-iphone-agent #224: CLI macOS binaries require macOS 26 — please pin MACOSX_DEPLOYMENT_TARG](https://github.com/onehumanbeing/esp32-iphone-agent/issues/224) — 2.0/10
-- onehumanbeing/esp32-iphone-agent · 4,977 stars · our test stage: handshake
-- Why: Standard compiler deployment target version mismatch, not an MCP server testing or integration issue.
-- Draft comment: Pin MACOSX_DEPLOYMENT_TARGET in your build workflow to support older macOS versions. We also offer deep MCP server audits if needed.
-- Open: https://github.com/onehumanbeing/esp32-iphone-agent/issues/224
+### 1. [agent-bev/bev-door #4: Automated Sealmark test of @agent-bev/mcp-server 0.2.6: graded B](https://github.com/agent-bev/bev-door/issues/4) — 6.0/10
+- agent-bev/bev-door · 0 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.agent-bev-bev-door.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/agent-bev/bev-door/issues/4
 
 ## Scanned
 
