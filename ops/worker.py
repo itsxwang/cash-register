@@ -543,7 +543,7 @@ def build_digest(items: list[dict], balances: dict, prev_balances: dict, scanned
     jobs = [it for it in items if it.get("kind") != "lead"]
     leads = [it for it in items if it.get("kind") == "lead"]
     top_jobs = sorted(jobs, key=lambda x: x.get("score", 0), reverse=True)[:5]
-    top_leads = sorted(leads, key=lambda x: x.get("score", 0), reverse=True)[:4]
+    top_leads = [it for it in sorted(leads, key=lambda x: x.get("score", 0), reverse=True) if it.get("score", 0) >= 5][:4]
 
     lines = [f"# Ops digest — {iso(now())}", ""]
     lines += ["## Money status", ""]
@@ -573,7 +573,7 @@ def build_digest(items: list[dict], balances: dict, prev_balances: dict, scanned
 
     lines += ["## Outreach queue — MCP leads", ""]
     if not top_leads:
-        lines += ["No new user setup issues found in the watched MCP repos.", ""]
+        lines += ["No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.", ""]
     for i, it in enumerate(top_leads, 1):
         lines.append(f"### {i}. [{it['title'][:110]}]({it['url']}) — {it.get('score', 0):.1f}/10")
         lines.append(f"- {it.get('repo')} · {it.get('stars', 0):,} stars · our test stage: {it.get('stage')}")
@@ -658,7 +658,11 @@ def publish_issue(digest: str, top: list[dict], state: dict) -> None:
                 state.setdefault("alerted", []).append(new_alert["id"])
             print(f"[issue] created #{created.get('number')}")
     except Exception as exc:  # noqa: BLE001
-        print(f"[issue] publish failed: {exc}", file=sys.stderr)
+        if isinstance(exc, urllib.error.HTTPError) and exc.code == 403:
+            print("[issue] token can create but not edit issues (403); ops/DIGEST.md is authoritative",
+                  file=sys.stderr)
+        else:
+            print(f"[issue] publish failed: {exc}", file=sys.stderr)
 
 
 # ---------------------------------------------------------------------------
