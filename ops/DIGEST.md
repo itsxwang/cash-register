@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-03T17:07:21Z
+# Ops digest — 2026-12-03T18:07:26Z
 
 ## Money status
 
@@ -28,14 +28,14 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 4. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 414 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 415 submissions/comments
 - Why: Explicitly requests video, animation, and heavy writing which is out of scope.
 - Draft first line: I specialize in technical documentation, data scripts, and core system audits rather than general video content creation.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ### 5. [The PumpCat Ticket Hunt](https://superteam.fun/earn/listing/the-pumpcat-ticket-hunt) — 1.0/10
-- Superteam · $80 USDC · due 2026-12-04 · 32 submissions/comments
+- Superteam · $80 USDC · due 2026-12-04 · 33 submissions/comments
 - Why: Involves playing games and tracking ticket hunts instead of engineering.
 - Draft first line: I specialize in automated data collection, testing, and backend development rather than user-side app testing.
 - Application questions: After your free ticket, what stopped you buying one more try? A no money, B did not trust  | Why that letter? One line. What would make you buy a try next time?
@@ -51,7 +51,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 0
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 0
 
 ## Human-only
 
