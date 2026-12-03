@@ -1,0 +1,47 @@
+name: ops-worker
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # hourly; GitHub may delay a few minutes
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: ops-worker
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: scan + score + publish digest
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python ops/worker.py
+
+      - name: commit digest + state
+        run: |
+          git config user.name "ops-worker"
+          git config user.email "ops-worker@users.noreply.github.com"
+          git add ops/DIGEST.md ops/state.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+            exit 0
+          fi
+          git commit -m "ops: $(date -u +%FT%TZ)"
+          git pull --rebase origin main || true
+          git push origin HEAD:main
