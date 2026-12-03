@@ -108,6 +108,18 @@
       bullets: ["Install → handshake → list → one call",
                 "Exact error, stderr tail, tool inventory",
                 "3 ranked fixes + one re-run, 2 days"]
+    },
+    "agency-audit-white-label": {
+      headline: "Sell AI visibility audits under your own brand",
+      bullets: ["36 buyer questions vs 3–5 competitors",
+                "Your logo, client-ready report in 48h",
+                "We never contact your client"]
+    },
+    "agency-audit-white-label-3": {
+      headline: "Three client audits, one fixed cost",
+      bullets: ["$83 per brand — your logo on every report",
+                "Same 36-question method, 5-day turnaround",
+                "Delivered by email, no download"]
     }
   };
 
