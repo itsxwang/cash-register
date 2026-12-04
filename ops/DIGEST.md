@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-04T16:07:17Z
+# Ops digest — 2026-12-04T17:07:30Z
 
 ## Money status
 
@@ -43,19 +43,19 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5246: pair-programming skill documents `pair config`, `pair profile` and a `pair-config.json` th](https://github.com/ruvnet/ruflo/issues/5246) — 8.5/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Directly relates to MCP core components and CLI tool configurations that fit rapid debugging.
-- Draft comment: Noticed your issue with ruflo pair config docs. I run an MCP audit service that quickly resolves Node CLI bugs and missing configurations. Want me to check it out?
-- Open: https://github.com/ruvnet/ruflo/issues/5246
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.
+- Draft comment: Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
 
 ## Scanned
 
 - Superteam: 9
-- CryptoJobs: 0
+- CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 2
 
 ## Human-only
 
