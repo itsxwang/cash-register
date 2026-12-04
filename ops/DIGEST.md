@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-04T08:07:18Z
+# Ops digest — 2026-12-04T09:07:22Z
 
 ## Money status
 
@@ -43,11 +43,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.
-- Draft comment: Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -55,7 +51,7 @@
 - CryptoJobs: 0
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 0
 
 ## Human-only
 
@@ -63,4 +59,4 @@
 
 ## Next action
 
-No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
+No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
