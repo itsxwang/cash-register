@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-04T20:07:18Z
+# Ops digest — 2026-12-04T23:22:00Z
 
 ## Money status
 
@@ -28,30 +28,30 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 4. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 445 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 448 submissions/comments
 - Why: Explicitly requests video, animation, and heavy writing which is out of scope.
 - Draft first line: I specialize in technical documentation, data scripts, and core system audits rather than general video content creation.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
-### 5. [The PumpCat Ticket Hunt](https://superteam.fun/earn/listing/the-pumpcat-ticket-hunt) — 1.0/10
-- Superteam · $80 USDC · due 2026-12-04 · 51 submissions/comments
-- Why: Involves playing games and tracking ticket hunts instead of engineering.
-- Draft first line: I specialize in automated data collection, testing, and backend development rather than user-side app testing.
-- Application questions: After your free ticket, what stopped you buying one more try? A no money, B did not trust  | Why that letter? One line. What would make you buy a try next time?
-- Open: https://superteam.fun/earn/listing/the-pumpcat-ticket-hunt
+### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
+- Superteam · $250 USDC · due 2026-12-14 · 937 submissions/comments
+- Why: Requires posting on X/Twitter, which is explicitly not suitable.
+- Draft first line: I do not manage social media accounts or X threads, focusing strictly on technical execution and documentation.
+- Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
+- Open: https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.
-- Draft comment: Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+### 1. [autonomous-ai/openharness #4365: cli-e2e: folders "a folder deleted while the daemon is down" times out: disco](https://github.com/autonomous-ai/openharness/issues/4365) — 6.6/10
+- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/autonomous-ai/openharness/issues/4365
 
 ## Scanned
 
-- Superteam: 9
+- Superteam: 8
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
@@ -59,7 +59,7 @@
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, Best Ukrainian Student Projects – Dev3Pack Hackath, MultiHopper Build & Route Challenge | Up to $50,00, The Raenest Global Bounty - Writing, Video & Anima, The PumpCat Ticket Hunt
+- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, Best Ukrainian Student Projects – Dev3Pack Hackath, MultiHopper Build & Route Challenge | Up to $50,00, The Raenest Global Bounty - Writing, Video & Anima, Create an Engaging X Thread Introducing Anna AI Me
 
 ## Next action
 
