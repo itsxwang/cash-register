@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-05T11:07:21Z
+# Ops digest — 2026-12-05T13:07:17Z
 
 ## Money status
 
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 947 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 949 submissions/comments
 - Why: Requires posting on X/Twitter, which is explicitly not suitable.
 - Draft first line: I do not manage social media accounts or X threads, focusing strictly on technical execution and documentation.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,7 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 8.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Direct Node.js MCP server spawn issue on Windows. Clear bug scope.
+- Draft comment: Hey @ruvnet, this looks like a PATH resolution issue with npx on Windows during the memory init spawn. I audit and fix MCP servers—want me to drop a patch or hop on a quick fix?
+- Open: https://github.com/ruvnet/ruflo/issues/5257
 
 ## Scanned
 
@@ -51,7 +55,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
@@ -59,4 +63,4 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Next action
 
-No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
+No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
