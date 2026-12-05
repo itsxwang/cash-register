@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-05T13:07:17Z
+# Ops digest — 2026-12-05T14:07:18Z
 
 ## Money status
 
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 949 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 951 submissions/comments
 - Why: Requires posting on X/Twitter, which is explicitly not suitable.
 - Draft first line: I do not manage social media accounts or X threads, focusing strictly on technical execution and documentation.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,11 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 8.5/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Direct Node.js MCP server spawn issue on Windows. Clear bug scope.
-- Draft comment: Hey @ruvnet, this looks like a PATH resolution issue with npx on Windows during the memory init spawn. I audit and fix MCP servers—want me to drop a patch or hop on a quick fix?
-- Open: https://github.com/ruvnet/ruflo/issues/5257
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.
+- Draft comment: Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
 
 ## Scanned
 
