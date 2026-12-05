@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-05T14:07:18Z
+# Ops digest — 2026-12-05T14:31:05Z
 
 ## Money status
 
@@ -43,11 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.
-- Draft comment: Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+### 1. [autonomous-ai/openharness #4365: cli-e2e: folders "a folder deleted while the daemon is down" times out: disco](https://github.com/autonomous-ai/openharness/issues/4365) — 6.6/10
+- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/autonomous-ai/openharness/issues/4365
 
 ## Scanned
 
