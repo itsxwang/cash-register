@@ -1,7 +1,5 @@
 {
- "alerted": [
-  "mcp:ruvnet/ruflo:5246"
- ],
+ "alerted": [],
  "balances": {
   "btc": {
    "sats": 0,
@@ -14,221 +12,79 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-05T14:31:06Z",
+ "last_run": "2026-12-05T17:07:27Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
-   "pitch": "Not suitable for a solo operator looking for short-term tasks.",
-   "reason": "Full-time role requiring a team, violating the solo operator constraints.",
+   "pitch": "I am a solo operator available for specific scoped tasks, not full-time employment.",
+   "reason": "Explicitly excluded: full-time roles.",
    "score": 0.0
   },
-  "gh:6685161222": {
-   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://itsxwang.github.io/mcp-health/",
-   "reason": "Fits existing MCP/AI/automation work",
-   "score": 6.5
-  },
-  "gh:6685161311": {
-   "pitch": "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://itsxwang.github.io/mcp-health/",
-   "reason": "Fits existing MCP/AI/automation work",
-   "score": 6.7
-  },
-  "mcp:DeusData/codebase-memory-mcp:3155": {
-   "pitch": "I reproduced this in a clean environment (our run: install stage). I maintain the public MCP smoke-test index at https://itsxwang.github.io/mcp-health/ and can share the exact repro or do a private deep-dive if useful.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 7.6
-  },
-  "mcp:agent-bev/bev-door:4": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.agent-bev-bev-door.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.0
-  },
-  "mcp:autonomous-ai/openharness:4365": {
-   "pitch": "Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:firecrawl/firecrawl-mcp-server:678": {
-   "pitch": "Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set \u2014 running in keyless mode. firecrawl_scrape ). Public result: https://itsxwang.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html \u2014 I can share the ",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.3
-  },
-  "mcp:firecrawl/firecrawl-mcp-server:710": {
-   "pitch": "Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set \u2014 running in keyless mode. firecrawl_scrape ). Public result: https://itsxwang.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html \u2014 I can share the ",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:kajisho5/ffmpeg-skill:838": {
-   "pitch": "Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.",
-   "reason": "Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.",
-   "score": 8.0
-  },
-  "mcp:koala73/worldmonitor:11719": {
-   "pitch": "I reproduced this in a clean environment (our run: handshake stage). I maintain the public MCP smoke-test index at https://itsxwang.github.io/mcp-health/ and can share the exact repro or do a private deep-dive if useful.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 8.4
-  },
-  "mcp:mcp-use/mcp-use:3170": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage: ytics domains Manage server domains github Manage GitHub App access alerts Manage alert ru). Public result: https://itsxwang.github.io/mcp-health/server/mcp-use-mcp-use.html \u2014 I can share the run log or",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.3
-  },
-  "mcp:mksglu/context-mode:1429": {
-   "pitch": "Remove the stale lock file manually using `rm ~/.context-mode/setup.lock` and rerun your setup command.",
-   "reason": "Stale setup lockfile preventing execution; easily resolved by manual deletion, low commercial intent.",
-   "score": 4.0
-  },
-  "mcp:mksglu/context-mode:1432": {
-   "pitch": "The absolute node path in the copilot mcp add command failed. Verify your nvm path or use a global node binary.",
-   "reason": "Path resolution failure for copilot-cli setup; minor config issue, low conversion potential.",
-   "score": 3.5
-  },
-  "mcp:mksglu/context-mode:1434": {
-   "pitch": "Update your installed package via `claude plugin update context-mode@context-mode` to match Claude Code's version requirements.",
-   "reason": "Standard version mismatch error in GitHub issue; unlikely to convert to paid audit.",
-   "score": 3.0
-  },
-  "mcp:onehumanbeing/esp32-iphone-agent:224": {
-   "pitch": "Pin MACOSX_DEPLOYMENT_TARGET in your build workflow to support older macOS versions. We also offer deep MCP server audits if needed.",
-   "reason": "Standard compiler deployment target version mismatch, not an MCP server testing or integration issue.",
-   "score": 2.0
-  },
-  "mcp:ruvnet/ruflo:5223": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.3
-  },
-  "mcp:ruvnet/ruflo:5232": {
-   "pitch": "I reproduced this in a clean environment (our run: handshake stage). I maintain the public MCP smoke-test index at https://itsxwang.github.io/mcp-health/ and can share the exact repro or do a private deep-dive if useful.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 8.4
-  },
-  "mcp:ruvnet/ruflo:5240": {
-   "pitch": "I reproduced this in a clean environment (our run: handshake stage). I maintain the public MCP smoke-test index at https://itsxwang.github.io/mcp-health/ and can share the exact repro or do a private deep-dive if useful.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 8.4
-  },
-  "mcp:ruvnet/ruflo:5242": {
-   "pitch": "I reproduced this in a clean environment (our run: handshake stage). I maintain the public MCP smoke-test index at https://itsxwang.github.io/mcp-health/ and can share the exact repro or do a private deep-dive if useful.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 8.4
-  },
-  "mcp:ruvnet/ruflo:5244": {
-   "pitch": "I reproduced this in a clean environment (our run: handshake stage). I maintain the public MCP smoke-test index at https://itsxwang.github.io/mcp-health/ and can share the exact repro or do a private deep-dive if useful.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 8.4
-  },
-  "mcp:ruvnet/ruflo:5246": {
-   "pitch": "Noticed your issue with ruflo pair config docs. I run an MCP audit service that quickly resolves Node CLI bugs and missing configurations. Want me to check it out?",
-   "reason": "Directly relates to MCP core components and CLI tool configurations that fit rapid debugging.",
-   "score": 8.5
-  },
   "mcp:ruvnet/ruflo:5257": {
-   "pitch": "Hey @ruvnet, this looks like a PATH resolution issue with npx on Windows during the memory init spawn. I audit and fix MCP servers\u2014want me to drop a patch or hop on a quick fix?",
-   "reason": "Direct Node.js MCP server spawn issue on Windows. Clear bug scope.",
-   "score": 8.5
+   "pitch": "I can audit your MCP setup and fix the Windows npx spawn ENOENT issue right now. Let's run a complete MCP configuration check.",
+   "reason": "Direct Node.js/MCP execution issue on Windows involving npx spawn failure; matches operator MCP debugging skills.",
+   "score": 9.5
   },
   "st:2bd5018b-5642-45e8-b268-c732ddc07a68": {
-   "pitch": "Need a clean technical backend or documentation for your student project? I deliver robust code modules quickly.",
-   "reason": "Hackathon project scope is too broad for a quick solo delivery.",
-   "score": 2.5
+   "pitch": "I focus on backend integrations and technical audits rather than student hackathon entries.",
+   "reason": "Hackathon submission for student projects on Solana; not a matching task.",
+   "score": 1.0
   },
   "st:591423c3-bb3e-4f91-8ff0-69f163038ede": {
-   "pitch": "Looking for robust Python automation or agent integrations? I build reliable pipelines and perform strict API testing.",
-   "reason": "Autonomous capital agent setup is complex and takes more than 3 days.",
-   "score": 3.0
-  },
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": {
-   "pitch": "Need rapid technical implementation? I build and test clean, high-performance web backends and scripts rapidly. Let's scope your integration.",
-   "reason": "Requires building a complex Solana product with user acquisition.",
+   "pitch": "I build Python scrapers and pipelines, but onchain trading agents require specialized Solana developer tooling.",
+   "reason": "Autonomous capital agent on Solana; out of scope for general Python/Node automation.",
    "score": 2.0
   },
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": {
+   "pitch": "I can build your routing logic and data pipelines, but this requires deep Solana smart contract expertise.",
+   "reason": "Solana smart contract and full product development required; exceeds solo operator capabilities.",
+   "score": 1.0
+  },
   "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": {
-   "pitch": "I build and audit technical systems, scrapers, and developer docs rather than community-facing marketing content.",
-   "reason": "Content creation and community guidance task, not technical dev work.",
+   "pitch": "I specialize in backend tooling and MCP server development rather than wallet user guides.",
+   "reason": "Crypto community transfer guide bounty; not suitable for technical agent.",
    "score": 0.0
   },
   "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": {
-   "pitch": "I focus exclusively on development, data pipelines, and technical documentation, not social media posting.",
-   "reason": "Requires creating an X thread, strictly out of operator scope.",
+   "pitch": "I do not author promotional threads or social media content.",
+   "reason": "Explicitly excluded: X/Twitter thread creation.",
    "score": 0.0
   },
   "st:b8818072-79a0-4dbf-9091-72d902907757": {
-   "pitch": "I do not manage social media accounts or X threads, focusing strictly on technical execution and documentation.",
-   "reason": "Requires posting on X/Twitter, which is explicitly not suitable.",
+   "pitch": "I do not handle social media threads or X/Twitter marketing campaigns.",
+   "reason": "Explicitly excluded: posting on X/Twitter.",
    "score": 0.0
   },
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": {
-   "pitch": "I specialize in technical documentation, data scripts, and core system audits rather than general video content creation.",
-   "reason": "Explicitly requests video, animation, and heavy writing which is out of scope.",
-   "score": 1.0
-  },
-  "st:f1475134-6cf0-4dc2-8c73-24271bb68134": {
-   "pitch": "I specialize in automated data collection, testing, and backend development rather than user-side app testing.",
-   "reason": "Involves playing games and tracking ticket hunts instead of engineering.",
-   "score": 1.0
+   "pitch": "I can document your API endpoints, but I do not produce marketing videos or general content.",
+   "reason": "Content writing and video/animation bounty; outside technical automation and docs scope.",
+   "score": 2.0
   },
   "st:f8748828-ed71-465b-bb2e-22f4be23715d": {
-   "pitch": "My focus is developer tooling, Python automation, and technical writing rather than promotional social media content.",
-   "reason": "Requires video creation or X threads, which are out of scope.",
+   "pitch": "I do not create video reviews or social media posts.",
+   "reason": "Explicitly excluded: video creation and X/Twitter posting.",
    "score": 0.0
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-05T14:31:06Z",
-  "gh:6685161222": "2026-12-03T09:48:49Z",
-  "gh:6685161311": "2026-12-03T09:48:49Z",
-  "mcp:DeusData/codebase-memory-mcp:3155": "2026-12-03T09:32:05Z",
-  "mcp:agent-bev/bev-door:4": "2026-12-03T09:47:03Z",
-  "mcp:autonomous-ai/openharness:4365": "2026-12-05T14:31:06Z",
-  "mcp:firecrawl/firecrawl-mcp-server:678": "2026-12-05T04:34:32Z",
-  "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-05T04:34:32Z",
-  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-05T14:07:19Z",
-  "mcp:koala73/worldmonitor:11719": "2026-12-03T09:32:05Z",
-  "mcp:mcp-use/mcp-use:3170": "2026-12-05T04:34:32Z",
-  "mcp:mksglu/context-mode:1429": "2026-12-03T10:07:26Z",
-  "mcp:mksglu/context-mode:1432": "2026-12-03T10:07:26Z",
-  "mcp:mksglu/context-mode:1434": "2026-12-03T10:07:26Z",
-  "mcp:onehumanbeing/esp32-iphone-agent:224": "2026-12-05T10:07:19Z",
-  "mcp:ruvnet/ruflo:5223": "2026-12-04T07:11:58Z",
-  "mcp:ruvnet/ruflo:5232": "2026-12-03T09:32:05Z",
-  "mcp:ruvnet/ruflo:5240": "2026-12-03T09:32:05Z",
-  "mcp:ruvnet/ruflo:5242": "2026-12-03T09:32:05Z",
-  "mcp:ruvnet/ruflo:5244": "2026-12-03T09:32:05Z",
-  "mcp:ruvnet/ruflo:5246": "2026-12-04T16:07:19Z",
-  "mcp:ruvnet/ruflo:5257": "2026-12-05T13:07:19Z",
-  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-05T14:31:06Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-05T14:31:06Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-05T14:31:06Z",
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-05T14:31:06Z",
-  "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": "2026-12-05T14:31:06Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-05T14:31:06Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-05T14:31:06Z",
-  "st:f1475134-6cf0-4dc2-8c73-24271bb68134": "2026-12-04T20:07:19Z",
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-05T14:31:06Z"
+  "cj:46755028a9ffaa0d": "2026-12-05T17:07:27Z",
+  "mcp:ruvnet/ruflo:5257": "2026-12-05T17:07:27Z",
+  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-05T17:07:27Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-05T17:07:27Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-05T17:07:27Z",
+  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-05T17:07:27Z",
+  "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": "2026-12-05T17:07:27Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-05T17:07:27Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-05T17:07:27Z",
+  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-05T17:07:27Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-05T14:07:09Z",
-  "DeusData/codebase-memory-mcp": "2026-12-05T13:07:08Z",
-  "IvanMurzak/Unity-MCP": "2026-12-05T14:07:14Z",
-  "KnockOutEZ/wigolo": "2026-12-05T14:07:12Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-05T14:30:58Z",
-  "agent-bev/bev-door": "2026-12-05T14:30:58Z",
-  "agenttrust/mcp-server": "2026-12-05T14:30:59Z",
-  "antvis/mcp-server-chart": "2026-12-05T14:07:15Z",
-  "apify/apify-mcp-server": "2026-12-05T13:07:12Z",
-  "autonomous-ai/openharness": "2026-12-05T14:30:58Z",
-  "clidey/whodb": "2026-12-05T14:07:12Z",
-  "czlonkowski/n8n-mcp": "2026-12-05T13:07:11Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-05T13:07:13Z",
-  "getsentry/MobileBuildMCP": "2026-12-05T14:07:10Z",
-  "kajisho5/ffmpeg-skill": "2026-12-05T14:07:11Z",
-  "koala73/worldmonitor": "2026-12-05T13:07:07Z",
-  "mcp-use/mcp-use": "2026-12-05T13:07:13Z",
-  "menaker/adtest-mcp": "2026-12-05T14:30:58Z",
-  "mksglu/context-mode": "2026-12-05T13:07:09Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-05T14:07:14Z",
-  "rooz21/x402": "2026-12-05T14:30:59Z",
-  "ruvnet/ruflo": "2026-12-05T13:07:07Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-05T14:30:57Z",
-  "thetahealth/mirobody": "2026-12-05T14:30:57Z"
+  "DeusData/codebase-memory-mcp": "2026-12-05T17:07:12Z",
+  "apify/apify-mcp-server": "2026-12-05T17:07:15Z",
+  "czlonkowski/n8n-mcp": "2026-12-05T17:07:14Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-05T17:07:17Z",
+  "koala73/worldmonitor": "2026-12-05T17:07:10Z",
+  "mcp-use/mcp-use": "2026-12-05T17:07:16Z",
+  "mksglu/context-mode": "2026-12-05T17:07:13Z",
+  "ruvnet/ruflo": "2026-12-05T17:07:11Z"
  }
 }
