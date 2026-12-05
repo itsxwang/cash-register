@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-05T10:07:18Z
+# Ops digest — 2026-12-05T11:07:21Z
 
 ## Money status
 
@@ -28,14 +28,14 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 4. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 456 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 457 submissions/comments
 - Why: Explicitly requests video, animation, and heavy writing which is out of scope.
 - Draft first line: I specialize in technical documentation, data scripts, and core system audits rather than general video content creation.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 944 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 947 submissions/comments
 - Why: Requires posting on X/Twitter, which is explicitly not suitable.
 - Draft first line: I do not manage social media accounts or X threads, focusing strictly on technical execution and documentation.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,11 +43,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Direct MCP architecture discussion for v5.0 upgrade aligns with Python testing expertise.
-- Draft comment: Hey! Upgrading the Python 3.11 floor and stabilizing tool contracts for v5.0 requires rigorous schema validation. We can run an automated MCP handshake and tool audit to ensure backward compatibility before deprecating beta features.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -55,7 +51,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 0
 
 ## Human-only
 
@@ -63,4 +59,4 @@
 
 ## Next action
 
-No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
+No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
