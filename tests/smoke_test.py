@@ -47,7 +47,7 @@ def main() -> None:
 
     # 1. config parsing + asset policy ----------------------------------------
     check("config parses", isinstance(cfg.get("addresses"), dict))
-    check("6 products in config (3 tools + digest + agency + audit)", len(cfg["tools"]) == 6)
+    check("9 products in config (3 tools + 3 subscriptions + 3 audits)", len(cfg["tools"]) == 9)
 
     banned = ("usdt", "usdc", "tether")
 
@@ -115,7 +115,7 @@ def main() -> None:
     # 6. catalog sync ------------------------------------------------------------
     cat_path = cr.write_catalog(cfg=cfg, site_dir=TMP / "site")
     catalog = json.loads(cat_path.read_text())
-    check("catalog has 6 products", len(catalog["tools"]) == 6)
+    check("catalog mirrors all config products", len(catalog["tools"]) == len(cfg["tools"]))
     check("catalog chains are eth/sol/btc", set(catalog["chains"]) == {"eth", "sol", "btc"})
     check("catalog ETH label", catalog["chains"]["eth"]["label"] == "ETH (Base)")
     check("catalog eth decimals 18", catalog["chains"]["eth"]["decimals"] == 18)
@@ -332,7 +332,7 @@ def main() -> None:
           not reveal_checkout, str(reveal_checkout))
     tool_pages = sorted((site / "tools").glob("*/index.html")) + sorted((site / "tools").glob("*/checkout.html"))
     check("tool pages share the root nav: pill toggle knob + navcta + 3-col footer",
-          len(tool_pages) == 12
+          len(tool_pages) == 15
           and all('class="knob"' in p.read_text(encoding="utf-8")
                   and 'class="btn navcta"' in p.read_text(encoding="utf-8")
                   and "foot-cols" in p.read_text(encoding="utf-8")
@@ -359,9 +359,8 @@ def main() -> None:
     check("hero art carries gradient defs + engraved/edge detailing on index",
           'class="hero-art"' in idx_text and idx_text.count("<radialGradient") == 3
           and "glyph-btc" in idx_text and "solbar-grad" in idx_text)
-    check("trust strip under hero (4 guarantees)",
-          all(s in idx_text for s in ("On-chain auto-confirm", "7-day refund",
-                                      "Email support", "No card needed")))
+    check("trust strip under hero (3 offer proof points)",
+          all(s in idx_text for s in ("25 audits done", "48h turnaround", "White-label")))
     check("redesigned cards: outcome copy + <=3 bullets + mono price in renderHome",
           "CARD_COPY" in store_js and "tool-card--bullets" in store_js
           and "price--big" in store_js)

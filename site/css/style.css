@@ -406,7 +406,7 @@ input::placeholder, textarea::placeholder {
 }
 @media (max-width: 767px) {
   .hero:has(.hero-art) { grid-template-columns: 1fr; padding-top: 40px; }
-  .hero-art { order: -1; }
+  .hero-art { order: 2; max-width: 320px; margin: 4px auto 0; }
 }
 
 /* bundle emphasis */
