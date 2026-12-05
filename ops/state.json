@@ -1,5 +1,7 @@
 {
- "alerted": [],
+ "alerted": [
+  "mcp:kajisho5/ffmpeg-skill:838"
+ ],
  "balances": {
   "btc": {
    "sats": 0,
@@ -12,12 +14,17 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-05T20:07:19Z",
+ "last_run": "2026-12-05T22:24:07Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "I am a solo operator available for specific scoped tasks, not full-time employment.",
    "reason": "Explicitly excluded: full-time roles.",
    "score": 0.0
+  },
+  "mcp:kajisho5/ffmpeg-skill:696": {
+   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
+   "reason": "Recent setup issue in a repo we already tested",
+   "score": 6.6
   },
   "mcp:kajisho5/ffmpeg-skill:838": {
    "pitch": "Handling ffmpeg-skill 5.0 changes? I can audit your Python MCP server handshake, tool schemas, and data pipelines to ensure zero breaking changes before release.",
@@ -71,39 +78,40 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-05T20:07:19Z",
-  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-05T18:07:17Z",
+  "cj:46755028a9ffaa0d": "2026-12-05T22:24:07Z",
+  "mcp:kajisho5/ffmpeg-skill:696": "2026-12-05T22:24:07Z",
+  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-05T22:24:07Z",
   "mcp:ruvnet/ruflo:5257": "2026-12-05T20:07:19Z",
-  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-05T20:07:19Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-05T20:07:19Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-05T20:07:19Z",
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-05T20:07:19Z",
-  "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": "2026-12-05T20:07:19Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-05T20:07:19Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-05T20:07:19Z",
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-05T20:07:19Z"
+  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-05T22:24:07Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-05T22:24:07Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-05T22:24:07Z",
+  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-05T22:24:07Z",
+  "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": "2026-12-05T22:24:07Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-05T22:24:07Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-05T22:24:07Z",
+  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-05T22:24:07Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-05T18:07:06Z",
+  "AgentDeskAI/browser-tools-mcp": "2026-12-05T22:24:01Z",
   "DeusData/codebase-memory-mcp": "2026-12-05T20:07:10Z",
-  "IvanMurzak/Unity-MCP": "2026-12-05T18:07:11Z",
-  "KnockOutEZ/wigolo": "2026-12-05T18:07:09Z",
+  "IvanMurzak/Unity-MCP": "2026-12-05T22:24:04Z",
+  "KnockOutEZ/wigolo": "2026-12-05T22:24:02Z",
   "achromat-ai/achromat-mcp-server": "2026-12-05T19:07:09Z",
   "agent-bev/bev-door": "2026-12-05T19:07:10Z",
   "agenttrust/mcp-server": "2026-12-05T19:07:12Z",
-  "antvis/mcp-server-chart": "2026-12-05T18:07:12Z",
+  "antvis/mcp-server-chart": "2026-12-05T22:24:05Z",
   "apify/apify-mcp-server": "2026-12-05T20:07:13Z",
   "autonomous-ai/openharness": "2026-12-05T19:07:08Z",
-  "clidey/whodb": "2026-12-05T18:07:10Z",
+  "clidey/whodb": "2026-12-05T22:24:03Z",
   "czlonkowski/n8n-mcp": "2026-12-05T20:07:12Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-05T20:07:15Z",
-  "getsentry/MobileBuildMCP": "2026-12-05T18:07:07Z",
-  "kajisho5/ffmpeg-skill": "2026-12-05T18:07:08Z",
+  "getsentry/MobileBuildMCP": "2026-12-05T22:24:01Z",
+  "kajisho5/ffmpeg-skill": "2026-12-05T22:24:02Z",
   "koala73/worldmonitor": "2026-12-05T20:07:09Z",
   "mcp-use/mcp-use": "2026-12-05T20:07:14Z",
   "menaker/adtest-mcp": "2026-12-05T19:07:10Z",
   "mksglu/context-mode": "2026-12-05T20:07:11Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-05T18:07:10Z",
+  "onehumanbeing/esp32-iphone-agent": "2026-12-05T22:24:03Z",
   "rooz21/x402": "2026-12-05T19:07:13Z",
   "ruvnet/ruflo": "2026-12-05T20:07:09Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-05T19:07:07Z",
