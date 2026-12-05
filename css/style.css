@@ -250,6 +250,8 @@ footer { border-top: 1px solid var(--line); margin-top: 96px; padding: 32px 0 40
 .hero { padding: 54px 0 30px; max-width: 720px; }
 .hero h1 { font-size: clamp(2.05rem, 1.2rem + 3.4vw, 2.75rem); line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.03em; }
 .hero p { font-size: 1.1rem; color: var(--muted); color: color-mix(in srgb, var(--ink) 72%, var(--bg)); margin: 0 0 22px; max-width: 52ch; }
+/* a callout hint directly under hero CTAs needs breathing room; .hero p zeroes it */
+.hero .row + .hint { margin-top: 14px; }
 /* gradient accent on the headline payoff phrase only (theme-dependent stops) */
 .grad-text {
   background: var(--grad-text);
