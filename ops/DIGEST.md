@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-05T19:07:20Z
+# Ops digest — 2026-12-05T20:07:17Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 2.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 465 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 466 submissions/comments
 - Why: Content writing and video/animation bounty; outside technical automation and docs scope.
 - Draft first line: I can document your API endpoints, but I do not produce marketing videos or general content.
 - Application questions: Add your Raenest Tag (@)
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 956 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 960 submissions/comments
 - Why: Explicitly excluded: posting on X/Twitter.
 - Draft first line: I do not handle social media threads or X/Twitter marketing campaigns.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,7 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 9.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Direct Node.js/MCP execution issue on Windows involving npx spawn failure; matches operator MCP debugging skills.
+- Draft comment: I can audit your MCP setup and fix the Windows npx spawn ENOENT issue right now. Let's run a complete MCP configuration check.
+- Open: https://github.com/ruvnet/ruflo/issues/5257
 
 ## Scanned
 
@@ -51,7 +55,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
@@ -59,4 +63,4 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Next action
 
-No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
+No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
