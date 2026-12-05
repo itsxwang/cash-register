@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-04T23:22:00Z
+# Ops digest — 2026-12-05T04:34:30Z
 
 ## Money status
 
@@ -28,7 +28,7 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 4. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 448 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 449 submissions/comments
 - Why: Explicitly requests video, animation, and heavy writing which is out of scope.
 - Draft first line: I specialize in technical documentation, data scripts, and core system audits rather than general video content creation.
 - Application questions: Add your Raenest Tag (@)
@@ -43,11 +43,26 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [autonomous-ai/openharness #4365: cli-e2e: folders "a folder deleted while the daemon is down" times out: disco](https://github.com/autonomous-ai/openharness/issues/4365) — 6.6/10
-- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
+### 1. [firecrawl/firecrawl-mcp-server #710: Dependency Security & AI Context: hono@4.12.27 OSV advisories + 120k snap](https://github.com/firecrawl/firecrawl-mcp-server/issues/710) — 6.6/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
 - Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/autonomous-ai/openharness/issues/4365
+- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://itsxwang.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the 
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/710
+
+### 2. [mcp-use/mcp-use #3170: `mcp-use dev` loads view modules from `MCP_ASSETS_URL`, so every view stays on "Compili](https://github.com/mcp-use/mcp-use/issues/3170) — 6.3/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage: ytics domains Manage server domains github Manage GitHub App access alerts Manage alert ru). Public result: https://itsxwang.github.io/mcp-health/server/mcp-use-mcp-use.html — I can share the run log or
+- Open: https://github.com/mcp-use/mcp-use/issues/3170
+
+### 3. [firecrawl/firecrawl-mcp-server #678: Tool calls with unknown or misspelled arguments succeed with the field dr](https://github.com/firecrawl/firecrawl-mcp-server/issues/678) — 6.3/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://itsxwang.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the 
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/678
 
 ## Scanned
 
@@ -55,7 +70,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 3
 
 ## Human-only
 
