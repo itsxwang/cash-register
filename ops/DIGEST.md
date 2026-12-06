@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-06T18:07:51Z
+# Ops digest — 2026-12-06T19:07:16Z
 
 ## Money status
 
@@ -22,7 +22,7 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 486 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 487 submissions/comments
 - Why: Focuses primarily on video, animation, and general writing bounties.
 - Draft first line: Skipping as video production and content creation are outside our core tech stack.
 - Application questions: Add your Raenest Tag (@)
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 999 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 1001 submissions/comments
 - Why: Requires posting promotional threads on X/Twitter, which is explicitly excluded.
 - Draft first line: Not suitable as we do not handle social media marketing or X threads.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,11 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 8.0/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Windows spawn npx ENOENT error during worker initialization in Node environment.
-- Draft comment: Spotted the Windows `spawn npx ENOENT` issue during memory init in ruflo. We specialize in cross-platform Node MCP server debugging and can fix this pipeline immediately.
-- Open: https://github.com/ruvnet/ruflo/issues/5257
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Clear Python 3.11 floor and tool restructuring issue where a Python MCP audit adds real value.
+- Draft comment: Planning Python 3.11 MCP tool deprecations is tricky. I can run an automated MCP handshake and schema audit to ensure your 5.0 tool stability contract holds up.
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
 
 ## Scanned
 
@@ -55,7 +55,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 1
 
 ## Human-only
 
