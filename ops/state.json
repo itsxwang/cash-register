@@ -12,7 +12,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-06T17:07:22Z",
+ "last_run": "2026-12-06T18:07:52Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "Skipping full-time employment roles in favor of task-based engagements.",
@@ -23,6 +23,11 @@
    "pitch": "Planning Python 3.11 MCP tool deprecations is tricky. I can run an automated MCP handshake and schema audit to ensure your 5.0 tool stability contract holds up.",
    "reason": "Clear Python 3.11 floor and tool restructuring issue where a Python MCP audit adds real value.",
    "score": 8.0
+  },
+  "mcp:koala73/worldmonitor:12020": {
+   "pitch": "Hey! Noticed imagery metadata leaking into WM Analyst country answers. I can quickly patch this prompt context logic in your repo if you want a clean fix.",
+   "reason": "This is a bug fix for imagery metadata leaking into LLM prompts, not an MCP server audit task.",
+   "score": 1.5
   },
   "mcp:ruvnet/ruflo:5257": {
    "pitch": "Spotted the Windows `spawn npx ENOENT` issue during memory init in ruflo. We specialize in cross-platform Node MCP server debugging and can fix this pipeline immediately.",
@@ -71,41 +76,42 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-06T17:07:22Z",
+  "cj:46755028a9ffaa0d": "2026-12-06T18:07:52Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-06T16:07:20Z",
-  "mcp:ruvnet/ruflo:5257": "2026-12-06T15:07:30Z",
+  "mcp:koala73/worldmonitor:12020": "2026-12-06T18:07:52Z",
+  "mcp:ruvnet/ruflo:5257": "2026-12-06T18:07:52Z",
   "mcp:ruvnet/ruflo:5263": "2026-12-06T15:07:30Z",
-  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-06T17:07:22Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-06T17:07:22Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-06T17:07:22Z",
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T17:07:22Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-06T17:07:22Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-06T17:07:22Z",
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-06T17:07:22Z"
+  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-06T18:07:52Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-06T18:07:52Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-06T18:07:52Z",
+  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T18:07:52Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-06T18:07:52Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-06T18:07:52Z",
+  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-06T18:07:52Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-06T16:07:09Z",
-  "DeusData/codebase-memory-mcp": "2026-12-06T15:07:19Z",
+  "DeusData/codebase-memory-mcp": "2026-12-06T18:07:41Z",
   "IvanMurzak/Unity-MCP": "2026-12-06T16:07:14Z",
   "KnockOutEZ/wigolo": "2026-12-06T16:07:11Z",
   "achromat-ai/achromat-mcp-server": "2026-12-06T17:07:10Z",
   "agent-bev/bev-door": "2026-12-06T17:07:12Z",
   "agenttrust/mcp-server": "2026-12-06T17:07:12Z",
   "antvis/mcp-server-chart": "2026-12-06T16:07:15Z",
-  "apify/apify-mcp-server": "2026-12-06T15:07:22Z",
+  "apify/apify-mcp-server": "2026-12-06T18:07:44Z",
   "autonomous-ai/openharness": "2026-12-06T17:07:10Z",
   "clidey/whodb": "2026-12-06T16:07:12Z",
-  "czlonkowski/n8n-mcp": "2026-12-06T15:07:20Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-06T15:07:23Z",
+  "czlonkowski/n8n-mcp": "2026-12-06T18:07:44Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-06T18:07:47Z",
   "getsentry/MobileBuildMCP": "2026-12-06T16:07:09Z",
   "kajisho5/ffmpeg-skill": "2026-12-06T16:07:10Z",
-  "koala73/worldmonitor": "2026-12-06T15:07:17Z",
-  "mcp-use/mcp-use": "2026-12-06T15:07:23Z",
+  "koala73/worldmonitor": "2026-12-06T18:07:40Z",
+  "mcp-use/mcp-use": "2026-12-06T18:07:45Z",
   "menaker/adtest-mcp": "2026-12-06T17:07:11Z",
-  "mksglu/context-mode": "2026-12-06T15:07:19Z",
+  "mksglu/context-mode": "2026-12-06T18:07:42Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-06T16:07:13Z",
   "rooz21/x402": "2026-12-06T17:07:13Z",
-  "ruvnet/ruflo": "2026-12-06T15:07:18Z",
+  "ruvnet/ruflo": "2026-12-06T18:07:40Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-06T17:07:08Z",
   "thetahealth/mirobody": "2026-12-06T17:07:09Z"
  }
