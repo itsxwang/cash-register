@@ -12,12 +12,17 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-06T15:07:30Z",
+ "last_run": "2026-12-06T16:07:20Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "Skipping full-time employment roles in favor of task-based engagements.",
    "reason": "Full-time remote or on-site contract position.",
    "score": 0.0
+  },
+  "mcp:kajisho5/ffmpeg-skill:838": {
+   "pitch": "Planning Python 3.11 MCP tool deprecations is tricky. I can run an automated MCP handshake and schema audit to ensure your 5.0 tool stability contract holds up.",
+   "reason": "Clear Python 3.11 floor and tool restructuring issue where a Python MCP audit adds real value.",
+   "score": 8.0
   },
   "mcp:ruvnet/ruflo:5257": {
    "pitch": "Spotted the Windows `spawn npx ENOENT` issue during memory init in ruflo. We specialize in cross-platform Node MCP server debugging and can fix this pipeline immediately.",
@@ -66,25 +71,34 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-06T15:07:30Z",
+  "cj:46755028a9ffaa0d": "2026-12-06T16:07:20Z",
+  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-06T16:07:20Z",
   "mcp:ruvnet/ruflo:5257": "2026-12-06T15:07:30Z",
   "mcp:ruvnet/ruflo:5263": "2026-12-06T15:07:30Z",
-  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-06T15:07:30Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-06T15:07:30Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-06T15:07:30Z",
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T15:07:30Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-06T15:07:30Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-06T15:07:30Z",
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-06T15:07:30Z"
+  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-06T16:07:20Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-06T16:07:20Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-06T16:07:20Z",
+  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T16:07:20Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-06T16:07:20Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-06T16:07:20Z",
+  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-06T16:07:20Z"
  },
  "target_scans": {
+  "AgentDeskAI/browser-tools-mcp": "2026-12-06T16:07:09Z",
   "DeusData/codebase-memory-mcp": "2026-12-06T15:07:19Z",
+  "IvanMurzak/Unity-MCP": "2026-12-06T16:07:14Z",
+  "KnockOutEZ/wigolo": "2026-12-06T16:07:11Z",
+  "antvis/mcp-server-chart": "2026-12-06T16:07:15Z",
   "apify/apify-mcp-server": "2026-12-06T15:07:22Z",
+  "clidey/whodb": "2026-12-06T16:07:12Z",
   "czlonkowski/n8n-mcp": "2026-12-06T15:07:20Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-06T15:07:23Z",
+  "getsentry/MobileBuildMCP": "2026-12-06T16:07:09Z",
+  "kajisho5/ffmpeg-skill": "2026-12-06T16:07:10Z",
   "koala73/worldmonitor": "2026-12-06T15:07:17Z",
   "mcp-use/mcp-use": "2026-12-06T15:07:23Z",
   "mksglu/context-mode": "2026-12-06T15:07:19Z",
+  "onehumanbeing/esp32-iphone-agent": "2026-12-06T16:07:13Z",
   "ruvnet/ruflo": "2026-12-06T15:07:18Z"
  }
 }
