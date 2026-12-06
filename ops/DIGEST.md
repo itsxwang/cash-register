@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-06T04:03:54Z
+# Ops digest — 2026-12-06T05:07:18Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 2.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 472 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 473 submissions/comments
 - Why: Content writing and video/animation bounty; outside technical automation and docs scope.
 - Draft first line: I can document your API endpoints, but I do not produce marketing videos or general content.
 - Application questions: Add your Raenest Tag (@)
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 972 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 973 submissions/comments
 - Why: Explicitly excluded: posting on X/Twitter.
 - Draft first line: I do not handle social media threads or X/Twitter marketing campaigns.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,11 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [autonomous-ai/openharness #4365: cli-e2e: folders "a folder deleted while the daemon is down" times out: disco](https://github.com/autonomous-ai/openharness/issues/4365) — 6.6/10
-- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/autonomous-ai/openharness/issues/4365
+### 1. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 9.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Direct Node.js/MCP execution issue on Windows involving npx spawn failure; matches operator MCP debugging skills.
+- Draft comment: I can audit your MCP setup and fix the Windows npx spawn ENOENT issue right now. Let's run a complete MCP configuration check.
+- Open: https://github.com/ruvnet/ruflo/issues/5257
 
 ## Scanned
 
