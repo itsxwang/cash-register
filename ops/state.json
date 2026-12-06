@@ -1,8 +1,5 @@
 {
- "alerted": [
-  "mcp:kajisho5/ffmpeg-skill:838",
-  "mcp:ruvnet/ruflo:5257"
- ],
+ "alerted": [],
  "balances": {
   "btc": {
    "sats": 0,
@@ -15,137 +12,79 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-06T13:43:39Z",
+ "last_run": "2026-12-06T15:07:30Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
-   "pitch": "I am a solo operator available for specific scoped tasks, not full-time employment.",
-   "reason": "Explicitly excluded: full-time roles.",
+   "pitch": "Skipping full-time employment roles in favor of task-based engagements.",
+   "reason": "Full-time remote or on-site contract position.",
    "score": 0.0
   },
-  "mcp:autonomous-ai/openharness:4365": {
-   "pitch": "Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:firecrawl/firecrawl-mcp-server:678": {
-   "pitch": "Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set \u2014 running in keyless mode. firecrawl_scrape ). Public result: https://itsxwang.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html \u2014 I can share the ",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.3
-  },
-  "mcp:firecrawl/firecrawl-mcp-server:710": {
-   "pitch": "Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set \u2014 running in keyless mode. firecrawl_scrape ). Public result: https://itsxwang.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html \u2014 I can share the ",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:kajisho5/ffmpeg-skill:696": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:kajisho5/ffmpeg-skill:838": {
-   "pitch": "Handling ffmpeg-skill 5.0 changes? I can audit your Python MCP server handshake, tool schemas, and data pipelines to ensure zero breaking changes before release.",
-   "reason": "Directly touches Python backend, MCP server architecture, and version planning.",
+  "mcp:ruvnet/ruflo:5257": {
+   "pitch": "Spotted the Windows `spawn npx ENOENT` issue during memory init in ruflo. We specialize in cross-platform Node MCP server debugging and can fix this pipeline immediately.",
+   "reason": "Windows spawn npx ENOENT error during worker initialization in Node environment.",
    "score": 8.0
   },
-  "mcp:mcp-use/mcp-use:3170": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage: ytics domains Manage server domains github Manage GitHub App access alerts Manage alert ru). Public result: https://itsxwang.github.io/mcp-health/server/mcp-use-mcp-use.html \u2014 I can share the run log or",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.3
-  },
-  "mcp:ruvnet/ruflo:5257": {
-   "pitch": "I can audit your MCP setup and fix the Windows npx spawn ENOENT issue right now. Let's run a complete MCP configuration check.",
-   "reason": "Direct Node.js/MCP execution issue on Windows involving npx spawn failure; matches operator MCP debugging skills.",
-   "score": 9.5
-  },
   "mcp:ruvnet/ruflo:5263": {
-   "pitch": "Hey ruv, spotted why SubagentStart is a no-op for the swarm registry. We can audit your MCP handshake and tool state mapping to fix this in under an hour. Want a quick review?",
-   "reason": "Directly relates to MCP and agent state handling; feasible for solo Python/Node audit.",
+   "pitch": "Noticed your subagents aren't updating the swarm state in ruflo. We can audit your MCP handshake and hooks to resolve state registry sync within 24 hours.",
+   "reason": "Clear MCP/swarm state bug in a major repo; direct entry for an MCP audit offer.",
    "score": 8.5
   },
   "st:2bd5018b-5642-45e8-b268-c732ddc07a68": {
-   "pitch": "I focus on backend integrations and technical audits rather than student hackathon entries.",
-   "reason": "Hackathon submission for student projects on Solana; not a matching task.",
+   "pitch": "Skipping due to full application hackathon scope.",
+   "reason": "Student hackathon project for Solana ecosystem.",
    "score": 1.0
   },
   "st:591423c3-bb3e-4f91-8ff0-69f163038ede": {
-   "pitch": "I build Python scrapers and pipelines, but onchain trading agents require specialized Solana developer tooling.",
-   "reason": "Autonomous capital agent on Solana; out of scope for general Python/Node automation.",
+   "pitch": "Outside our immediate focus on Python pipelines, static sites, and MCP audits.",
+   "reason": "Autonomous capital agent on Solana requires blockchain integration and trading logic.",
    "score": 2.0
   },
   "st:6506004c-0442-4233-8af1-cf5e26919d71": {
-   "pitch": "I can build your routing logic and data pipelines, but this requires deep Solana smart contract expertise.",
-   "reason": "Solana smart contract and full product development required; exceeds solo operator capabilities.",
+   "pitch": "Not suitable for our automation and technical audit capabilities.",
+   "reason": "Solana onchain product development requires extensive smart contract work, exceeding solo operator scope.",
    "score": 1.0
   },
   "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": {
-   "pitch": "I specialize in backend tooling and MCP server development rather than wallet user guides.",
-   "reason": "Crypto community transfer guide bounty; not suitable for technical agent.",
-   "score": 0.0
-  },
-  "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": {
-   "pitch": "I do not author promotional threads or social media content.",
-   "reason": "Explicitly excluded: X/Twitter thread creation.",
+   "pitch": "Not applicable for our technical engineering and audit capabilities.",
+   "reason": "Content creation and community explanation bounty.",
    "score": 0.0
   },
   "st:b8818072-79a0-4dbf-9091-72d902907757": {
-   "pitch": "I do not handle social media threads or X/Twitter marketing campaigns.",
-   "reason": "Explicitly excluded: posting on X/Twitter.",
+   "pitch": "Not suitable as we do not handle social media marketing or X threads.",
+   "reason": "Requires posting promotional threads on X/Twitter, which is explicitly excluded.",
    "score": 0.0
   },
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": {
-   "pitch": "I can document your API endpoints, but I do not produce marketing videos or general content.",
-   "reason": "Content writing and video/animation bounty; outside technical automation and docs scope.",
-   "score": 2.0
+   "pitch": "Skipping as video production and content creation are outside our core tech stack.",
+   "reason": "Focuses primarily on video, animation, and general writing bounties.",
+   "score": 1.0
   },
   "st:f8748828-ed71-465b-bb2e-22f4be23715d": {
-   "pitch": "I do not create video reviews or social media posts.",
-   "reason": "Explicitly excluded: video creation and X/Twitter posting.",
+   "pitch": "Excluded as we do not create promotional videos or social media posts.",
+   "reason": "Requires video or X thread creation for product promotion.",
    "score": 0.0
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-06T13:43:39Z",
-  "mcp:autonomous-ai/openharness:4365": "2026-12-06T04:03:56Z",
-  "mcp:firecrawl/firecrawl-mcp-server:678": "2026-12-06T13:43:39Z",
-  "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-06T13:43:39Z",
-  "mcp:kajisho5/ffmpeg-skill:696": "2026-12-05T22:24:07Z",
-  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-06T12:07:17Z",
-  "mcp:mcp-use/mcp-use:3170": "2026-12-06T13:43:39Z",
-  "mcp:ruvnet/ruflo:5257": "2026-12-06T13:43:39Z",
-  "mcp:ruvnet/ruflo:5263": "2026-12-06T13:43:39Z",
-  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-06T13:43:39Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-06T13:43:39Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-06T13:43:39Z",
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T13:43:39Z",
-  "st:802068f4-7f49-48fb-9b9a-511cce2a93d3": "2026-12-05T22:24:07Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-06T13:43:39Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-06T13:43:39Z",
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-06T13:43:39Z"
+  "cj:46755028a9ffaa0d": "2026-12-06T15:07:30Z",
+  "mcp:ruvnet/ruflo:5257": "2026-12-06T15:07:30Z",
+  "mcp:ruvnet/ruflo:5263": "2026-12-06T15:07:30Z",
+  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-06T15:07:30Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-06T15:07:30Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-06T15:07:30Z",
+  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T15:07:30Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-06T15:07:30Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-06T15:07:30Z",
+  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-06T15:07:30Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-06T12:07:08Z",
-  "DeusData/codebase-memory-mcp": "2026-12-06T13:43:34Z",
-  "IvanMurzak/Unity-MCP": "2026-12-06T12:07:13Z",
-  "KnockOutEZ/wigolo": "2026-12-06T12:07:10Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-06T13:07:40Z",
-  "agent-bev/bev-door": "2026-12-06T13:07:42Z",
-  "agenttrust/mcp-server": "2026-12-06T13:07:43Z",
-  "antvis/mcp-server-chart": "2026-12-06T12:07:14Z",
-  "apify/apify-mcp-server": "2026-12-06T13:43:35Z",
-  "autonomous-ai/openharness": "2026-12-06T13:07:40Z",
-  "clidey/whodb": "2026-12-06T12:07:11Z",
-  "czlonkowski/n8n-mcp": "2026-12-06T13:43:34Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-06T13:43:36Z",
-  "getsentry/MobileBuildMCP": "2026-12-06T12:07:09Z",
-  "kajisho5/ffmpeg-skill": "2026-12-06T12:07:10Z",
-  "koala73/worldmonitor": "2026-12-06T13:43:33Z",
-  "mcp-use/mcp-use": "2026-12-06T13:43:35Z",
-  "menaker/adtest-mcp": "2026-12-06T13:07:41Z",
-  "mksglu/context-mode": "2026-12-06T13:43:34Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-06T12:07:12Z",
-  "rooz21/x402": "2026-12-06T13:07:43Z",
-  "ruvnet/ruflo": "2026-12-06T13:43:33Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-06T13:07:38Z",
-  "thetahealth/mirobody": "2026-12-06T13:07:39Z"
+  "DeusData/codebase-memory-mcp": "2026-12-06T15:07:19Z",
+  "apify/apify-mcp-server": "2026-12-06T15:07:22Z",
+  "czlonkowski/n8n-mcp": "2026-12-06T15:07:20Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-06T15:07:23Z",
+  "koala73/worldmonitor": "2026-12-06T15:07:17Z",
+  "mcp-use/mcp-use": "2026-12-06T15:07:23Z",
+  "mksglu/context-mode": "2026-12-06T15:07:19Z",
+  "ruvnet/ruflo": "2026-12-06T15:07:18Z"
  }
 }
