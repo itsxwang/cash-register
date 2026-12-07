@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-07T06:07:16Z
+# Ops digest — 2026-12-07T15:46:25Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 2.0/10
-- Superteam · $500 USDC · due 2026-12-24 · 35 submissions/comments
+- Superteam · $500 USDC · due 2026-12-24 · 36 submissions/comments
 - Why: Autonomous capital agent on Solana requires blockchain integration and trading logic.
 - Draft first line: Outside our immediate focus on Python pipelines, static sites, and MCP audits.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
@@ -22,7 +22,7 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 493 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 500 submissions/comments
 - Why: Focuses primarily on video, animation, and general writing bounties.
 - Draft first line: Skipping as video production and content creation are outside our core tech stack.
 - Application questions: Add your Raenest Tag (@)
@@ -35,7 +35,7 @@
 - Open: https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 1020 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 1039 submissions/comments
 - Why: Requires posting promotional threads on X/Twitter, which is explicitly excluded.
 - Draft first line: Not suitable as we do not handle social media marketing or X threads.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
@@ -43,11 +43,11 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Clear Python 3.11 floor and tool restructuring issue where a Python MCP audit adds real value.
-- Draft comment: Planning Python 3.11 MCP tool deprecations is tricky. I can run an automated MCP handshake and schema audit to ensure your 5.0 tool stability contract holds up.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+### 1. [autonomous-ai/openharness #4365: cli-e2e: folders "a folder deleted while the daemon is down" times out: disco](https://github.com/autonomous-ai/openharness/issues/4365) — 6.6/10
+- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/autonomous-ai/openharness/issues/4365
 
 ## Scanned
 
