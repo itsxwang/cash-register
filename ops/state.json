@@ -12,125 +12,85 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-07T15:46:27Z",
+ "last_run": "2026-12-07T17:07:32Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
-   "pitch": "Skipping full-time employment roles in favor of task-based engagements.",
-   "reason": "Full-time remote or on-site contract position.",
+   "pitch": "",
+   "reason": "Full-time remote role, which violates the solo operator's constraints.",
    "score": 0.0
   },
-  "mcp:autonomous-ai/openharness:4365": {
-   "pitch": "Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:kajisho5/ffmpeg-skill:838": {
-   "pitch": "Planning Python 3.11 MCP tool deprecations is tricky. I can run an automated MCP handshake and schema audit to ensure your 5.0 tool stability contract holds up.",
-   "reason": "Clear Python 3.11 floor and tool restructuring issue where a Python MCP audit adds real value.",
-   "score": 8.0
-  },
-  "mcp:koala73/worldmonitor:12020": {
-   "pitch": "Hey! Noticed imagery metadata leaking into WM Analyst country answers. I can quickly patch this prompt context logic in your repo if you want a clean fix.",
-   "reason": "This is a bug fix for imagery metadata leaking into LLM prompts, not an MCP server audit task.",
-   "score": 1.5
-  },
   "mcp:mcp-use/mcp-use:3232": {
-   "pitch": "Integrating MCPAgent with public MCP servers is straightforward. We can test this handshake and set up the read-only stdio config quickly. Would you like a robust example script?",
-   "reason": "Directly matches MCP server handshake and integration testing capabilities using npx stdio config.",
+   "pitch": "I can help configure and test your MCPAgent connection to the public OpenAgentForum MCP server. Let's set up an audit.",
+   "reason": "Clear integration example request for connecting an MCPAgent to a public MCP server.",
    "score": 9.0
   },
-  "mcp:ruvnet/ruflo:5257": {
-   "pitch": "Spotted the Windows `spawn npx ENOENT` issue during memory init in ruflo. We specialize in cross-platform Node MCP server debugging and can fix this pipeline immediately.",
-   "reason": "Windows spawn npx ENOENT error during worker initialization in Node environment.",
-   "score": 8.0
-  },
-  "mcp:ruvnet/ruflo:5263": {
-   "pitch": "Noticed your subagents aren't updating the swarm state in ruflo. We can audit your MCP handshake and hooks to resolve state registry sync within 24 hours.",
-   "reason": "Clear MCP/swarm state bug in a major repo; direct entry for an MCP audit offer.",
+  "mcp:mksglu/context-mode:1458": {
+   "pitch": "I can diagnose your Zed editor MCP handshake issue and patch the startup sequence. Let's run an MCP server audit.",
+   "reason": "Zed editor MCP server startup failure and ctx_doctor bug.",
    "score": 8.5
   },
+  "mcp:ruvnet/ruflo:5257": {
+   "pitch": "That spawn ENOENT is an npx path resolution bug in Windows environments. I can help test and fix your MCP server handshake.",
+   "reason": "Specific Windows spawn ENOENT issue during MCP server memory initialization.",
+   "score": 9.0
+  },
   "mcp:ruvnet/ruflo:5270": {
-   "pitch": "Handling clean uninstallation of complex development tools requires careful state tracking. Have you considered an automated cleanup script to safely purge residual configs?",
-   "reason": "Installation/uninstallation scope is messy and non-standard for a quick MCP audit.",
-   "score": 3.0
+   "pitch": "I can audit your MCP installation footprint and provide a clean uninstallation routine. Let's discuss an MCP audit.",
+   "reason": "Directly matches MCP server uninstallation and environment audit scope.",
+   "score": 8.5
   },
   "st:2bd5018b-5642-45e8-b268-c732ddc07a68": {
-   "pitch": "Skipping due to full application hackathon scope.",
-   "reason": "Student hackathon project for Solana ecosystem.",
-   "score": 1.0
-  },
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": {
-   "pitch": "Outside our immediate focus on Python pipelines, static sites, and MCP audits.",
-   "reason": "Autonomous capital agent on Solana requires blockchain integration and trading logic.",
+   "pitch": "",
+   "reason": "Student hackathon project for Solana ecosystem; too broad for a quick solo operational task.",
    "score": 2.0
   },
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": {
-   "pitch": "Not suitable for our automation and technical audit capabilities.",
-   "reason": "Solana onchain product development requires extensive smart contract work, exceeding solo operator scope.",
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": {
+   "pitch": "",
+   "reason": "Task involves writing X threads and memecoin/token promotion, which are excluded.",
+   "score": 0.0
+  },
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": {
+   "pitch": "",
+   "reason": "Solana autonomous agent integration is outside core solo operator capabilities.",
    "score": 1.0
   },
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": {
-   "pitch": "Not applicable for our technical engineering and audit capabilities.",
-   "reason": "Content creation and community explanation bounty.",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": {
+   "pitch": "",
+   "reason": "Requires full Solana app development, transaction volume scaling, and team-based business creation.",
    "score": 0.0
   },
   "st:b8818072-79a0-4dbf-9091-72d902907757": {
-   "pitch": "Not suitable as we do not handle social media marketing or X threads.",
-   "reason": "Requires posting promotional threads on X/Twitter, which is explicitly excluded.",
+   "pitch": "",
+   "reason": "Task involves posting on X/Twitter, which is explicitly not suitable.",
    "score": 0.0
   },
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": {
-   "pitch": "Skipping as video production and content creation are outside our core tech stack.",
-   "reason": "Focuses primarily on video, animation, and general writing bounties.",
-   "score": 1.0
-  },
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": {
-   "pitch": "Excluded as we do not create promotional videos or social media posts.",
-   "reason": "Requires video or X thread creation for product promotion.",
+   "pitch": "",
+   "reason": "Requires video editing and animation, which are explicitly excluded capabilities.",
    "score": 0.0
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-07T15:46:27Z",
-  "mcp:autonomous-ai/openharness:4365": "2026-12-07T15:46:27Z",
-  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-07T06:07:17Z",
-  "mcp:koala73/worldmonitor:12020": "2026-12-06T18:07:52Z",
-  "mcp:mcp-use/mcp-use:3232": "2026-12-07T05:40:16Z",
-  "mcp:ruvnet/ruflo:5257": "2026-12-07T05:40:16Z",
-  "mcp:ruvnet/ruflo:5263": "2026-12-06T15:07:30Z",
-  "mcp:ruvnet/ruflo:5270": "2026-12-07T05:40:16Z",
-  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-07T15:46:27Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-07T15:46:27Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-07T15:46:27Z",
-  "st:6811845f-d135-4c63-9e31-a5f3fc4139f9": "2026-12-06T20:07:21Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-07T15:46:27Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-07T15:46:27Z",
-  "st:f8748828-ed71-465b-bb2e-22f4be23715d": "2026-12-07T15:46:27Z"
+  "cj:46755028a9ffaa0d": "2026-12-07T17:07:32Z",
+  "mcp:mcp-use/mcp-use:3232": "2026-12-07T17:07:32Z",
+  "mcp:mksglu/context-mode:1458": "2026-12-07T17:07:32Z",
+  "mcp:ruvnet/ruflo:5257": "2026-12-07T17:07:32Z",
+  "mcp:ruvnet/ruflo:5270": "2026-12-07T17:07:32Z",
+  "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-07T17:07:32Z",
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-07T17:07:32Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-07T17:07:32Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-07T17:07:32Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-07T17:07:32Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-07T17:07:32Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-07T06:07:08Z",
-  "DeusData/codebase-memory-mcp": "2026-12-07T05:40:07Z",
-  "IvanMurzak/Unity-MCP": "2026-12-07T06:07:13Z",
-  "KnockOutEZ/wigolo": "2026-12-07T06:07:10Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-07T15:46:18Z",
-  "agent-bev/bev-door": "2026-12-07T15:46:19Z",
-  "agenttrust/mcp-server": "2026-12-07T15:46:19Z",
-  "antvis/mcp-server-chart": "2026-12-07T06:07:14Z",
-  "apify/apify-mcp-server": "2026-12-07T05:40:10Z",
-  "autonomous-ai/openharness": "2026-12-07T15:46:17Z",
-  "clidey/whodb": "2026-12-07T06:07:11Z",
-  "czlonkowski/n8n-mcp": "2026-12-07T05:40:09Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-07T05:40:12Z",
-  "getsentry/MobileBuildMCP": "2026-12-07T06:07:09Z",
-  "kajisho5/ffmpeg-skill": "2026-12-07T06:07:09Z",
-  "koala73/worldmonitor": "2026-12-07T05:40:05Z",
-  "mcp-use/mcp-use": "2026-12-07T05:40:11Z",
-  "menaker/adtest-mcp": "2026-12-07T15:46:18Z",
-  "mksglu/context-mode": "2026-12-07T05:40:08Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-07T06:07:12Z",
-  "rooz21/x402": "2026-12-07T15:46:20Z",
-  "ruvnet/ruflo": "2026-12-07T05:40:06Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-07T15:46:16Z",
-  "thetahealth/mirobody": "2026-12-07T15:46:17Z"
+  "DeusData/codebase-memory-mcp": "2026-12-07T17:07:13Z",
+  "apify/apify-mcp-server": "2026-12-07T17:07:17Z",
+  "czlonkowski/n8n-mcp": "2026-12-07T17:07:15Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-07T17:07:24Z",
+  "koala73/worldmonitor": "2026-12-07T17:07:11Z",
+  "mcp-use/mcp-use": "2026-12-07T17:07:18Z",
+  "mksglu/context-mode": "2026-12-07T17:07:14Z",
+  "ruvnet/ruflo": "2026-12-07T17:07:12Z"
  }
 }

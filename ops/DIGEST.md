@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-07T15:46:25Z
+# Ops digest — 2026-12-07T17:07:30Z
 
 ## Money status
 
@@ -8,46 +8,60 @@
 
 ## Top paid work
 
-### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 2.0/10
+### 1. [Best Ukrainian Student Projects – Dev3Pack Hackathon](https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon) — 2.0/10
+- Superteam · $550 USDG · due 2026-12-09 · 6 submissions/comments
+- Why: Student hackathon project for Solana ecosystem; too broad for a quick solo operational task.
+- Open: https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon
+
+### 2. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 1.0/10
 - Superteam · $500 USDC · due 2026-12-24 · 36 submissions/comments
-- Why: Autonomous capital agent on Solana requires blockchain integration and trading logic.
-- Draft first line: Outside our immediate focus on Python pipelines, static sites, and MCP audits.
+- Why: Solana autonomous agent integration is outside core solo operator capabilities.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
-### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 1.0/10
+### 3. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 0.0/10
 - Superteam · $5,000 USDC · due 2027-01-11 · 94 submissions/comments
-- Why: Solana onchain product development requires extensive smart contract work, exceeding solo operator scope.
-- Draft first line: Not suitable for our automation and technical audit capabilities.
+- Why: Requires full Solana app development, transaction volume scaling, and team-based business creation.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
-### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
+### 4. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 0.0/10
 - Superteam · $13,000 USDC · due 2026-12-13 · 500 submissions/comments
-- Why: Focuses primarily on video, animation, and general writing bounties.
-- Draft first line: Skipping as video production and content creation are outside our core tech stack.
+- Why: Requires video editing and animation, which are explicitly excluded capabilities.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
-### 4. [Best Ukrainian Student Projects – Dev3Pack Hackathon](https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon) — 1.0/10
-- Superteam · $550 USDG · due 2026-12-09 · 6 submissions/comments
-- Why: Student hackathon project for Solana ecosystem.
-- Draft first line: Skipping due to full application hackathon scope.
-- Open: https://superteam.fun/earn/listing/best-ukrainian-student-projects-dev3pack-hackathon
-
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 1039 submissions/comments
-- Why: Requires posting promotional threads on X/Twitter, which is explicitly excluded.
-- Draft first line: Not suitable as we do not handle social media marketing or X threads.
+- Superteam · $250 USDC · due 2026-12-14 · 1040 submissions/comments
+- Why: Task involves posting on X/Twitter, which is explicitly not suitable.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
 - Open: https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1
 
 ## Outreach queue — MCP leads
 
-### 1. [autonomous-ai/openharness #4365: cli-e2e: folders "a folder deleted while the daemon is down" times out: disco](https://github.com/autonomous-ai/openharness/issues/4365) — 6.6/10
-- autonomous-ai/openharness · 1,489 stars · our test stage: list_tools
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: list_tools stage). Public result: https://itsxwang.github.io/mcp-health/server/ai.autonomous.harness-harness.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/autonomous-ai/openharness/issues/4365
+### 1. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 9.0/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Specific Windows spawn ENOENT issue during MCP server memory initialization.
+- Draft comment: That spawn ENOENT is an npx path resolution bug in Windows environments. I can help test and fix your MCP server handshake.
+- Open: https://github.com/ruvnet/ruflo/issues/5257
+
+### 2. [mcp-use/mcp-use #3232: Example: connect MCPAgent to the public OpenAgentForum MCP server](https://github.com/mcp-use/mcp-use/issues/3232) — 9.0/10
+- mcp-use/mcp-use · 10,966 stars · our test stage: handshake
+- Captured error: `ytics domains Manage server domains github Manage GitHub App access alerts Manage alert rules checklist Run publishing checks Account: login Sign in to Manufact`
+- Why: Clear integration example request for connecting an MCPAgent to a public MCP server.
+- Draft comment: I can help configure and test your MCPAgent connection to the public OpenAgentForum MCP server. Let's set up an audit.
+- Open: https://github.com/mcp-use/mcp-use/issues/3232
+
+### 3. [ruvnet/ruflo #5270: Excessively invasive installation and lack of a comprehensive, safe uninstallation mechani](https://github.com/ruvnet/ruflo/issues/5270) — 8.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Directly matches MCP server uninstallation and environment audit scope.
+- Draft comment: I can audit your MCP installation footprint and provide a clean uninstallation routine. Let's discuss an MCP audit.
+- Open: https://github.com/ruvnet/ruflo/issues/5270
+
+### 4. [mksglu/context-mode #1458: [Bug]: Zed broken on 2.2.7 — bare `context-mode` no longer starts the MCP server, a](https://github.com/mksglu/context-mode/issues/1458) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Zed editor MCP server startup failure and ctx_doctor bug.
+- Draft comment: I can diagnose your Zed editor MCP handshake issue and patch the startup sequence. Let's run an MCP server audit.
+- Open: https://github.com/mksglu/context-mode/issues/1458
 
 ## Scanned
 
@@ -55,11 +69,11 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 4
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, The Raenest Global Bounty - Writing, Video & Anima, Best Ukrainian Student Projects – Dev3Pack Hackath, Create an Engaging X Thread Introducing Anna AI Me
+- Superteam requires a logged-in submission for: Best Ukrainian Student Projects – Dev3Pack Hackath, Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, The Raenest Global Bounty - Writing, Video & Anima, Create an Engaging X Thread Introducing Anna AI Me
 
 ## Next action
 
