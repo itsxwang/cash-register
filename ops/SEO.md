@@ -19,10 +19,24 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
 - **URL Inspection requests** ("priority crawl queue"): the `$149` audit landing and the `$19`
   MCP private report page. The store homepage was already on Google; deeper pages were not.
 
+## 2026-12-07 status
+
+- Google did read the sitemap on 2026-12-06: drilldown says **Last read 12/6/26**,
+  **0 discovered pages**, **"Sitemap could not be read"**. This was a real failed read, not a
+  queued job.
+- Re-submitted the same sitemap on 2026-12-07T05:35Z; GSC now shows **Submitted Dec 7, 2026**.
+  The status cell still caches "Couldn't fetch" from the previous attempt.
+- Ran GSC **URL Inspection → Test live URL** on the sitemap at 2026-12-07T05:36Z:
+  **"URL is available to Google"**, **"Page can be indexed"**. Google's crawler can fetch it now.
+  The failure was almost certainly a transient 404 during the 2026-12-06 Pages deploy
+  (the file itself has been HTTP 200 `application/xml`, 2,104 bytes, 14 valid URLs, no BOM).
+- No file change is needed. Wait for Google's next retry; do not add a duplicate sitemap file.
+
 ## Next checks
 
-1. In 24–48h, open GSC → Sitemaps. If still "Couldn't fetch", inspect
-   `https://itsxwang.github.io/cash-register/sitemap.xml` in URL Inspection and read the fetch error.
+1. In 24–48h, open GSC → Sitemaps. If the status is still "Couldn't fetch" **and** Last read
+   stays 12/6, the retry has not happened yet; check again the following day. If Last read
+   advances to 12/7 and still fails, capture the new drilldown text and inspect the live test again.
 2. Check GSC → Pages for indexed count. Expect the tool/landing pages to appear after the
    sitemap is read.
 3. Re-run IndexNow only when pages are added or materially changed (not on a schedule — repeated
