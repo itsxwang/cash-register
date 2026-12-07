@@ -12,7 +12,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-07T19:07:22Z",
+ "last_run": "2026-12-07T20:07:23Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "",
@@ -32,6 +32,11 @@
   "mcp:mksglu/context-mode:1458": {
    "pitch": "I can diagnose your Zed editor MCP handshake issue and patch the startup sequence. Let's run an MCP server audit.",
    "reason": "Zed editor MCP server startup failure and ctx_doctor bug.",
+   "score": 8.5
+  },
+  "mcp:mksglu/context-mode:1464": {
+   "pitch": "Noticed your context-mode setup failure on Android. I can audit your MCP handshake logic and fix the binary path resolution in a quick PR.",
+   "reason": "Directly relates to MCP handshake and setup failures on a known tool.",
    "score": 8.5
   },
   "mcp:ruvnet/ruflo:5257": {
@@ -76,42 +81,43 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-07T19:07:22Z",
+  "cj:46755028a9ffaa0d": "2026-12-07T20:07:23Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-07T18:07:25Z",
   "mcp:mcp-use/mcp-use:3232": "2026-12-07T17:07:32Z",
-  "mcp:mksglu/context-mode:1458": "2026-12-07T17:07:32Z",
-  "mcp:ruvnet/ruflo:5257": "2026-12-07T17:07:32Z",
-  "mcp:ruvnet/ruflo:5270": "2026-12-07T17:07:32Z",
+  "mcp:mksglu/context-mode:1458": "2026-12-07T20:07:23Z",
+  "mcp:mksglu/context-mode:1464": "2026-12-07T20:07:23Z",
+  "mcp:ruvnet/ruflo:5257": "2026-12-07T20:07:23Z",
+  "mcp:ruvnet/ruflo:5270": "2026-12-07T20:07:23Z",
   "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-07T17:07:32Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-07T19:07:22Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-07T19:07:22Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-07T19:07:22Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-07T19:07:22Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-07T19:07:22Z"
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-07T20:07:23Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-07T20:07:23Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-07T20:07:23Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-07T20:07:23Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-07T20:07:23Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-07T18:07:07Z",
-  "DeusData/codebase-memory-mcp": "2026-12-07T17:07:13Z",
+  "DeusData/codebase-memory-mcp": "2026-12-07T20:07:11Z",
   "IvanMurzak/Unity-MCP": "2026-12-07T18:07:14Z",
   "KnockOutEZ/wigolo": "2026-12-07T18:07:11Z",
   "achromat-ai/achromat-mcp-server": "2026-12-07T19:07:10Z",
   "agent-bev/bev-door": "2026-12-07T19:07:11Z",
   "agenttrust/mcp-server": "2026-12-07T19:07:13Z",
   "antvis/mcp-server-chart": "2026-12-07T18:07:15Z",
-  "apify/apify-mcp-server": "2026-12-07T17:07:17Z",
+  "apify/apify-mcp-server": "2026-12-07T20:07:15Z",
   "autonomous-ai/openharness": "2026-12-07T19:07:09Z",
   "clidey/whodb": "2026-12-07T18:07:12Z",
-  "czlonkowski/n8n-mcp": "2026-12-07T17:07:15Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-07T17:07:24Z",
+  "czlonkowski/n8n-mcp": "2026-12-07T20:07:13Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-07T20:07:17Z",
   "getsentry/MobileBuildMCP": "2026-12-07T18:07:08Z",
   "kajisho5/ffmpeg-skill": "2026-12-07T18:07:10Z",
-  "koala73/worldmonitor": "2026-12-07T17:07:11Z",
-  "mcp-use/mcp-use": "2026-12-07T17:07:18Z",
+  "koala73/worldmonitor": "2026-12-07T20:07:08Z",
+  "mcp-use/mcp-use": "2026-12-07T20:07:16Z",
   "menaker/adtest-mcp": "2026-12-07T19:07:11Z",
-  "mksglu/context-mode": "2026-12-07T17:07:14Z",
+  "mksglu/context-mode": "2026-12-07T20:07:12Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-07T18:07:13Z",
   "rooz21/x402": "2026-12-07T19:07:13Z",
-  "ruvnet/ruflo": "2026-12-07T17:07:12Z",
+  "ruvnet/ruflo": "2026-12-07T20:07:10Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-07T19:07:07Z",
   "thetahealth/mirobody": "2026-12-07T19:07:08Z"
  }
