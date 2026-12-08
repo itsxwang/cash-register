@@ -32,6 +32,15 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   (the file itself has been HTTP 200 `application/xml`, 2,104 bytes, 14 valid URLs, no BOM).
 - No file change is needed. Wait for Google's next retry; do not add a duplicate sitemap file.
 
+## 2026-12-08 recheck
+
+- GSC Sitemaps still shows **Submitted Dec 7, 2026**, **Last read 12/7/26**, **0 discovered
+  pages**, **"Sitemap could not be read"**. The status cell is unchanged from the failed read.
+- Live file re-verified 2026-12-08T05:02Z: HTTP 200, `content-type: application/xml`,
+  `last-modified: 2026-12-08T05:00:26Z`, 14 valid `<url>` entries, XML parses cleanly, no BOM.
+- `robots.txt` still points to the same sitemap. Nothing to fix on our side; Google has not
+  retried since the Dec 7 submission. Check again 2026-12-09/10 before changing anything.
+
 ## Next checks
 
 1. In 24–48h, open GSC → Sitemaps. If the status is still "Couldn't fetch" **and** Last read
