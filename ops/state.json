@@ -12,12 +12,17 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-08T18:07:26Z",
+ "last_run": "2026-12-08T19:07:22Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "Not suitable as full-time on-site or long-term contract roles are excluded.",
    "reason": "Full-time contract role requiring a team/permanent placement.",
    "score": 1.0
+  },
+  "mcp:kajisho5/ffmpeg-skill:838": {
+   "pitch": "Hey! Planning Python 3.11 changes and tool shapes for 5.0 is tricky. I can run an automated MCP handshake and tool audit to ensure your beta-to-stable transition stays clean.",
+   "reason": "Clear Python roadmap issue; ideal for proposing a targeted MCP audit/refactoring fix.",
+   "score": 8.0
   },
   "mcp:ruvnet/ruflo:5315": {
    "pitch": "Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.",
@@ -56,23 +61,32 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-08T18:07:26Z",
+  "cj:46755028a9ffaa0d": "2026-12-08T19:07:22Z",
+  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-08T19:07:22Z",
   "mcp:ruvnet/ruflo:5315": "2026-12-08T18:07:26Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-08T18:07:26Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-08T18:07:26Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-08T18:07:26Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-08T18:07:26Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-08T18:07:26Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-08T18:07:26Z"
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-08T19:07:22Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-08T19:07:22Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-08T19:07:22Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-08T19:07:22Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-08T19:07:22Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-08T19:07:22Z"
  },
  "target_scans": {
+  "AgentDeskAI/browser-tools-mcp": "2026-12-08T19:07:10Z",
   "DeusData/codebase-memory-mcp": "2026-12-08T18:07:08Z",
+  "IvanMurzak/Unity-MCP": "2026-12-08T19:07:16Z",
+  "KnockOutEZ/wigolo": "2026-12-08T19:07:13Z",
+  "antvis/mcp-server-chart": "2026-12-08T19:07:17Z",
   "apify/apify-mcp-server": "2026-12-08T18:07:11Z",
+  "clidey/whodb": "2026-12-08T19:07:14Z",
   "czlonkowski/n8n-mcp": "2026-12-08T18:07:10Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-08T18:07:13Z",
+  "getsentry/MobileBuildMCP": "2026-12-08T19:07:11Z",
+  "kajisho5/ffmpeg-skill": "2026-12-08T19:07:12Z",
   "koala73/worldmonitor": "2026-12-08T18:07:06Z",
   "mcp-use/mcp-use": "2026-12-08T18:07:12Z",
   "mksglu/context-mode": "2026-12-08T18:07:09Z",
+  "onehumanbeing/esp32-iphone-agent": "2026-12-08T19:07:15Z",
   "ruvnet/ruflo": "2026-12-08T18:07:07Z"
  }
 }
