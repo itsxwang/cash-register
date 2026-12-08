@@ -12,7 +12,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-08T08:07:21Z",
+ "last_run": "2026-12-08T09:07:24Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "",
@@ -37,6 +37,16 @@
   "mcp:mksglu/context-mode:1464": {
    "pitch": "Noticed your context-mode setup failure on Android. I can audit your MCP handshake logic and fix the binary path resolution in a quick PR.",
    "reason": "Directly relates to MCP handshake and setup failures on a known tool.",
+   "score": 8.5
+  },
+  "mcp:mksglu/context-mode:1467": {
+   "pitch": "The qwen extensions link exit failure is causing your setup rollback. We audit and fix MCP tool integrations across Node environments\u2014want a quick diagnostic?",
+   "reason": "Qwen extension link failure during setup on macOS; clear Node.js debugging target.",
+   "score": 8.0
+  },
+  "mcp:mksglu/context-mode:1468": {
+   "pitch": "Codex config parser error and gemini hook registration are breaking your setup. We specialize in MCP handshake and config audits\u2014want us to diagnose and patch this directly?",
+   "reason": "Direct Node.js setup failure on codex config parsing and gemini hooks, highly fixable.",
    "score": 8.5
   },
   "mcp:ruvnet/ruflo:5257": {
@@ -86,44 +96,46 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-08T08:07:21Z",
+  "cj:46755028a9ffaa0d": "2026-12-08T09:07:24Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-08T07:07:15Z",
   "mcp:mcp-use/mcp-use:3232": "2026-12-07T17:07:32Z",
   "mcp:mksglu/context-mode:1458": "2026-12-07T20:07:23Z",
   "mcp:mksglu/context-mode:1464": "2026-12-07T20:07:23Z",
+  "mcp:mksglu/context-mode:1467": "2026-12-08T09:07:24Z",
+  "mcp:mksglu/context-mode:1468": "2026-12-08T09:07:24Z",
   "mcp:ruvnet/ruflo:5257": "2026-12-07T20:07:23Z",
   "mcp:ruvnet/ruflo:5270": "2026-12-07T20:07:23Z",
   "st:2bd5018b-5642-45e8-b268-c732ddc07a68": "2026-12-07T17:07:32Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-08T08:07:21Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-08T08:07:21Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-08T08:07:21Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-08T08:07:21Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-08T08:07:21Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-08T08:07:21Z"
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-08T09:07:24Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-08T09:07:24Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-08T09:07:24Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-08T09:07:24Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-08T09:07:24Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-08T09:07:24Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-08T07:07:06Z",
-  "DeusData/codebase-memory-mcp": "2026-12-08T06:07:09Z",
+  "DeusData/codebase-memory-mcp": "2026-12-08T09:07:10Z",
   "IvanMurzak/Unity-MCP": "2026-12-08T07:07:12Z",
   "KnockOutEZ/wigolo": "2026-12-08T07:07:09Z",
   "achromat-ai/achromat-mcp-server": "2026-12-08T08:07:10Z",
   "agent-bev/bev-door": "2026-12-08T08:07:12Z",
   "agenttrust/mcp-server": "2026-12-08T08:07:12Z",
   "antvis/mcp-server-chart": "2026-12-08T07:07:12Z",
-  "apify/apify-mcp-server": "2026-12-08T06:07:12Z",
+  "apify/apify-mcp-server": "2026-12-08T09:07:13Z",
   "autonomous-ai/openharness": "2026-12-08T08:07:10Z",
   "clidey/whodb": "2026-12-08T07:07:10Z",
-  "czlonkowski/n8n-mcp": "2026-12-08T06:07:10Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-08T06:07:14Z",
+  "czlonkowski/n8n-mcp": "2026-12-08T09:07:12Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-08T09:07:15Z",
   "getsentry/MobileBuildMCP": "2026-12-08T07:07:07Z",
   "kajisho5/ffmpeg-skill": "2026-12-08T07:07:08Z",
-  "koala73/worldmonitor": "2026-12-08T06:07:07Z",
-  "mcp-use/mcp-use": "2026-12-08T06:07:13Z",
+  "koala73/worldmonitor": "2026-12-08T09:07:08Z",
+  "mcp-use/mcp-use": "2026-12-08T09:07:14Z",
   "menaker/adtest-mcp": "2026-12-08T08:07:11Z",
-  "mksglu/context-mode": "2026-12-08T06:07:10Z",
+  "mksglu/context-mode": "2026-12-08T09:07:11Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-08T07:07:11Z",
   "rooz21/x402": "2026-12-08T08:07:13Z",
-  "ruvnet/ruflo": "2026-12-08T06:07:08Z",
+  "ruvnet/ruflo": "2026-12-08T09:07:09Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-08T08:07:08Z",
   "thetahealth/mirobody": "2026-12-08T08:07:09Z"
  }

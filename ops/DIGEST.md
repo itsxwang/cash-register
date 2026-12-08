@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-08T08:07:20Z
+# Ops digest — 2026-12-08T09:07:23Z
 
 ## Money status
 
@@ -20,7 +20,7 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 0.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 510 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 512 submissions/comments
 - Why: Requires video editing and animation, which are explicitly excluded capabilities.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
@@ -32,14 +32,24 @@
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
 
 ### 5. [Create an Engaging X Thread Introducing Anna AI Messenger](https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1) — 0.0/10
-- Superteam · $250 USDC · due 2026-12-14 · 1059 submissions/comments
+- Superteam · $250 USDC · due 2026-12-14 · 1062 submissions/comments
 - Why: Task involves posting on X/Twitter, which is explicitly not suitable.
 - Application questions: Provide a short description outlining your creative approach for the X thread. | Link to any original visual assets or graphics you created for the thread (if applicable).
 - Open: https://superteam.fun/earn/listing/create-an-engaging-x-thread-introducing-anna-ai-messenger-1
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [mksglu/context-mode #1468: setup FAIL: codex, gemini, copilot-cli (73bded8b7f65)](https://github.com/mksglu/context-mode/issues/1468) — 8.5/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Direct Node.js setup failure on codex config parsing and gemini hooks, highly fixable.
+- Draft comment: Codex config parser error and gemini hook registration are breaking your setup. We specialize in MCP handshake and config audits—want us to diagnose and patch this directly?
+- Open: https://github.com/mksglu/context-mode/issues/1468
+
+### 2. [mksglu/context-mode #1467: setup FAIL: qwen, omp (d9d14ad81214)](https://github.com/mksglu/context-mode/issues/1467) — 8.0/10
+- mksglu/context-mode · 34,118 stars · our test stage: handshake
+- Why: Qwen extension link failure during setup on macOS; clear Node.js debugging target.
+- Draft comment: The qwen extensions link exit failure is causing your setup rollback. We audit and fix MCP tool integrations across Node environments—want a quick diagnostic?
+- Open: https://github.com/mksglu/context-mode/issues/1467
 
 ## Scanned
 
@@ -47,7 +57,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 2
 
 ## Human-only
 
@@ -55,4 +65,4 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Next action
 
-No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
+No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
