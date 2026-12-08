@@ -40,6 +40,11 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   `last-modified: 2026-12-08T05:00:26Z`, 14 valid `<url>` entries, XML parses cleanly, no BOM.
 - `robots.txt` still points to the same sitemap. Nothing to fix on our side; Google has not
   retried since the Dec 7 submission. Check again 2026-12-09/10 before changing anything.
+- **URL Inspection 2026-12-08:** both money pages are already in Google:
+  - `tools/agency-audit-white-label/` — **"URL is on Google" / "Page is indexed"**.
+  - `tools/citation-audit-once/` — **"URL is on Google" / "Page is indexed"**.
+- GSC → Pages: **6 indexed**, **4 crawled - currently not indexed**, last update 12/4/26.
+  The sitemap read failure is not blocking the revenue pages; no re-index request needed.
 
 ## Next checks
 
