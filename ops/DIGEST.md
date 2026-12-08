@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-08T20:07:18Z
+# Ops digest — 2026-12-08T23:07:15Z
 
 ## Money status
 
@@ -22,14 +22,14 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 529 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 531 submissions/comments
 - Why: Requires video and animation production which is out of scope.
 - Draft first line: Skipping due to video/animation and heavy content creation requirements.
 - Application questions: Add your Raenest Tag (@)
 - Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 9 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 10 submissions/comments
 - Why: Requires producing up to 2-minute videos and community workshop participation.
 - Draft first line: Not a match since video editing and community management are excluded.
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,7 +42,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [ruvnet/ruflo #5315: memory search ignores .claude-flow/embeddings.json; proposal: multilingual embedding model](https://github.com/ruvnet/ruflo/issues/5315) — 9.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Clear embedding dimension bug in MCP/Node ecosystem with exact reproduction steps.
+- Draft comment: Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.
+- Open: https://github.com/ruvnet/ruflo/issues/5315
 
 ## Scanned
 
@@ -50,7 +54,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
@@ -58,4 +62,4 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Next action
 
-No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
+No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
