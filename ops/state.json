@@ -14,7 +14,7 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-09T12:07:19Z",
+ "last_run": "2026-12-09T13:07:41Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "Not suitable as full-time on-site or long-term contract roles are excluded.",
@@ -68,28 +68,28 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-09T12:07:19Z",
+  "cj:46755028a9ffaa0d": "2026-12-09T13:07:41Z",
   "mcp:kajisho5/ffmpeg-skill:696": "2026-12-09T02:47:15Z",
   "mcp:kajisho5/ffmpeg-skill:838": "2026-12-09T12:07:19Z",
   "mcp:ruvnet/ruflo:5315": "2026-12-09T11:07:18Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-09T12:07:19Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-09T12:07:19Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-09T12:07:19Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-09T12:07:19Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-09T12:07:19Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-09T12:07:19Z"
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-09T13:07:41Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-09T13:07:41Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-09T13:07:41Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-09T13:07:41Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-09T13:07:41Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-09T13:07:41Z"
  },
  "target_scans": {
   "AgentDeskAI/browser-tools-mcp": "2026-12-09T12:07:09Z",
   "DeusData/codebase-memory-mcp": "2026-12-09T11:07:11Z",
   "IvanMurzak/Unity-MCP": "2026-12-09T12:07:14Z",
   "KnockOutEZ/wigolo": "2026-12-09T12:07:12Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-09T10:07:09Z",
-  "agent-bev/bev-door": "2026-12-09T10:07:10Z",
-  "agenttrust/mcp-server": "2026-12-09T10:07:11Z",
+  "achromat-ai/achromat-mcp-server": "2026-12-09T13:07:16Z",
+  "agent-bev/bev-door": "2026-12-09T13:07:17Z",
+  "agenttrust/mcp-server": "2026-12-09T13:07:19Z",
   "antvis/mcp-server-chart": "2026-12-09T12:07:15Z",
   "apify/apify-mcp-server": "2026-12-09T11:07:13Z",
-  "autonomous-ai/openharness": "2026-12-09T10:07:08Z",
+  "autonomous-ai/openharness": "2026-12-09T13:07:15Z",
   "clidey/whodb": "2026-12-09T12:07:13Z",
   "czlonkowski/n8n-mcp": "2026-12-09T11:07:12Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-09T11:07:15Z",
@@ -97,12 +97,12 @@
   "kajisho5/ffmpeg-skill": "2026-12-09T12:07:11Z",
   "koala73/worldmonitor": "2026-12-09T11:07:09Z",
   "mcp-use/mcp-use": "2026-12-09T11:07:14Z",
-  "menaker/adtest-mcp": "2026-12-09T10:07:10Z",
+  "menaker/adtest-mcp": "2026-12-09T13:07:17Z",
   "mksglu/context-mode": "2026-12-09T11:07:11Z",
   "onehumanbeing/esp32-iphone-agent": "2026-12-09T12:07:13Z",
-  "rooz21/x402": "2026-12-09T10:07:12Z",
+  "rooz21/x402": "2026-12-09T13:07:20Z",
   "ruvnet/ruflo": "2026-12-09T11:07:10Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-09T10:07:07Z",
-  "thetahealth/mirobody": "2026-12-09T10:07:07Z"
+  "samuelgursky/davinci-resolve-mcp": "2026-12-09T13:07:13Z",
+  "thetahealth/mirobody": "2026-12-09T13:07:14Z"
  }
 }
