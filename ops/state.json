@@ -12,12 +12,17 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-09T21:07:18Z",
+ "last_run": "2026-12-09T22:07:18Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
    "pitch": "N/A",
    "reason": "Full-time role, not a solo operator task.",
    "score": 1.0
+  },
+  "gh:6905893590": {
+   "pitch": "Not suitable for this operator's specific capabilities.",
+   "reason": "Requires deep C++/hardware tensor library expertise, not suitable for a solo web/MCP/Python operator.",
+   "score": 0.0
   },
   "mcp:kajisho5/ffmpeg-skill:838": {
    "pitch": "Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?",
@@ -61,37 +66,38 @@
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-09T21:07:18Z",
-  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-09T19:07:27Z",
+  "cj:46755028a9ffaa0d": "2026-12-09T22:07:18Z",
+  "gh:6905893590": "2026-12-09T22:07:18Z",
+  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-09T22:07:18Z",
   "mcp:ruvnet/ruflo:5315": "2026-12-09T21:07:18Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-09T21:07:18Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-09T21:07:18Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-09T21:07:18Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-09T21:07:18Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-09T21:07:18Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-09T21:07:18Z"
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-09T22:07:18Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-09T22:07:18Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-09T22:07:18Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-09T22:07:18Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-09T22:07:18Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-09T22:07:18Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-09T19:07:16Z",
+  "AgentDeskAI/browser-tools-mcp": "2026-12-09T22:07:07Z",
   "DeusData/codebase-memory-mcp": "2026-12-09T21:07:10Z",
-  "IvanMurzak/Unity-MCP": "2026-12-09T19:07:21Z",
-  "KnockOutEZ/wigolo": "2026-12-09T19:07:18Z",
+  "IvanMurzak/Unity-MCP": "2026-12-09T22:07:13Z",
+  "KnockOutEZ/wigolo": "2026-12-09T22:07:10Z",
   "achromat-ai/achromat-mcp-server": "2026-12-09T20:07:11Z",
   "agent-bev/bev-door": "2026-12-09T20:07:12Z",
   "agenttrust/mcp-server": "2026-12-09T20:07:13Z",
-  "antvis/mcp-server-chart": "2026-12-09T19:07:22Z",
+  "antvis/mcp-server-chart": "2026-12-09T22:07:14Z",
   "apify/apify-mcp-server": "2026-12-09T21:07:13Z",
   "autonomous-ai/openharness": "2026-12-09T20:07:10Z",
-  "clidey/whodb": "2026-12-09T19:07:19Z",
+  "clidey/whodb": "2026-12-09T22:07:11Z",
   "czlonkowski/n8n-mcp": "2026-12-09T21:07:12Z",
   "firecrawl/firecrawl-mcp-server": "2026-12-09T21:07:15Z",
-  "getsentry/MobileBuildMCP": "2026-12-09T19:07:17Z",
-  "kajisho5/ffmpeg-skill": "2026-12-09T19:07:18Z",
+  "getsentry/MobileBuildMCP": "2026-12-09T22:07:08Z",
+  "kajisho5/ffmpeg-skill": "2026-12-09T22:07:09Z",
   "koala73/worldmonitor": "2026-12-09T21:07:08Z",
   "mcp-use/mcp-use": "2026-12-09T21:07:14Z",
   "menaker/adtest-mcp": "2026-12-09T20:07:12Z",
   "mksglu/context-mode": "2026-12-09T21:07:11Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-09T19:07:20Z",
+  "onehumanbeing/esp32-iphone-agent": "2026-12-09T22:07:12Z",
   "rooz21/x402": "2026-12-09T20:07:14Z",
   "ruvnet/ruflo": "2026-12-09T21:07:09Z",
   "samuelgursky/davinci-resolve-mcp": "2026-12-09T20:07:09Z",
