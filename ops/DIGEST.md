@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-09T20:07:21Z
+# Ops digest — 2026-12-09T21:07:17Z
 
 ## Money status
 
@@ -34,7 +34,7 @@
 - Open: https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/
 
 ### 5. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 0.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 563 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 565 submissions/comments
 - Why: Requires video and animation, which are explicitly outside operator capabilities.
 - Draft first line: N/A
 - Application questions: Add your Raenest Tag (@)
@@ -42,7 +42,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [ruvnet/ruflo #5315: memory search ignores .claude-flow/embeddings.json; proposal: multilingual embedding model](https://github.com/ruvnet/ruflo/issues/5315) — 9.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Perfect fit for MCP server auditing and Node.js debugging skills.
+- Draft comment: I can audit your embedding model configuration and fix the search-side mismatch. I specialize in MCP server debugging and can provide a patch for this issue.
+- Open: https://github.com/ruvnet/ruflo/issues/5315
 
 ## Scanned
 
@@ -50,7 +54,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
