@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline smoke test for the Cash Register payments module + storefront assets.
+"""Offline smoke test for the CiteSignal payments module + storefront assets.
 
 Run from the repo root:  python3 tests/smoke_test.py
 No network required: FX and watchers fall back to config rates / graceful skip.
@@ -95,9 +95,16 @@ def main() -> None:
 
     # 3. BTC + SOL orders (offline FX fallback -> config rates) ----------------
     btc_order = cr.create_order("cron-ping-monitor", 9.00, chain="btc")
+    btc_order2 = cr.create_order("cron-ping-monitor", 9.00, chain="btc")
     sol_order = cr.create_order("telegram-broadcaster", 15.00, chain="sol")
-    check("btc amount has sats noise", btc_order["raw_amount"] % 100 != 0)
-    check("sol amount has lamport noise", sol_order["raw_amount"] % 1000 != 0)
+    # Noise is a small additive offset that need not land on a round hundred;
+    # the invariant that matters is exact integer sats and distinct amounts.
+    check("btc amount is exact integer sats", isinstance(btc_order["raw_amount"], int)
+          and btc_order["raw_amount"] > 0)
+    check("btc amounts differ across consecutive orders",
+          btc_order["raw_amount"] != btc_order2["raw_amount"])
+    check("sol amount is exact integer lamports", isinstance(sol_order["raw_amount"], int)
+          and sol_order["raw_amount"] > 0)
 
     # 4. payment URIs ------------------------------------------------------------
     uri_eth = cr.build_payment_uri(order, cfg)

@@ -1,4 +1,4 @@
-"""Cash Register — a generic crypto-checkout + delivery module.
+"""CiteSignal — a generic crypto-checkout + delivery module.
 
 Revenue arrives in decentralized, non-freezable assets only: native BTC /
 ETH / SOL. No Stripe, no PayPal, no KYC, and no centralized stablecoins

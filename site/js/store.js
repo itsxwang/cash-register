@@ -1,4 +1,4 @@
-/* Cash Register storefront JS — vanilla, no build step.
+/* CiteSignal storefront JS — vanilla, no build step.
  * Serves: home tool grid, per-tool checkout, order status, download gating.
  * All data comes from statically generated JSON (payments CLI -> site/data/).
  */

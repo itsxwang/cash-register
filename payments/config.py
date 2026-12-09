@@ -1,4 +1,4 @@
-"""Config loader for Cash Register.
+"""Config loader for CiteSignal.
 
 `config.yaml` is parsed with a tiny, dependency-free YAML-subset parser that
 supports exactly what the project needs:

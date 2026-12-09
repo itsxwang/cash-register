@@ -1,4 +1,4 @@
-/* Cash Register storefront motion — calm confidence per design-language.md v2.
+/* CiteSignal storefront motion — calm confidence per design-language.md v2.
  * Scroll reveal (fade+rise 12px, 500ms ease-out, 60ms stagger), stat-counter
  * utility, and nothing else. prefers-reduced-motion: everything stays visible,
  * nothing animates. The html.js gate is set pre-paint by the head snippet, so

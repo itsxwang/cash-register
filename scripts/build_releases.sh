@@ -88,7 +88,7 @@ stage_invoice "$STAGE/cash-register-bundle/crypto-invoice-generator"
 ( cd tools_src/tg_broadcast &&
   cp broadcast_bot.py README.md "$STAGE/cash-register-bundle/telegram-broadcaster/" )
 cat > "$STAGE/cash-register-bundle/README.md" <<'MD'
-# Cash Register Bundle — all tools, one payment
+# CiteSignal Bundle — all tools, one payment
 
 Thank you for buying the lifetime bundle! Everything you paid for is in the
 subfolders; each tool also has its own README.

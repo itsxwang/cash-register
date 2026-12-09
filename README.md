@@ -1,4 +1,4 @@
-# Cash Register 💸⛓️
+# CiteSignal
 
 **A reusable crypto-checkout + digital-product-delivery stack** — plus the first
 three sellable micro-tools. Built for a solo founder with a $0 service budget:

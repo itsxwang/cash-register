@@ -133,7 +133,7 @@ def cmd_confirm_template(args) -> int:
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="payments",
-        description="Cash Register — crypto checkout + delivery for digital products")
+        description="CiteSignal — crypto checkout + delivery for digital products")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     sp = sub.add_parser("create", help="create a new order")
