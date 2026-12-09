@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-09T17:02:17Z
+# Ops digest — 2026-12-09T18:07:30Z
 
 ## Money status
 
@@ -8,64 +8,45 @@
 
 ## Top paid work
 
-### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 2.0/10
+### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
 - Superteam · $500 USDC · due 2026-12-24 · 39 submissions/comments
-- Why: Solana autonomous trading agent challenge exceeds standard pipeline capabilities.
-- Draft first line: Too heavy on Solana trading mechanics for a quick turnaround.
+- Why: Technical task involving agent deployment; fits Python/automation skills well.
+- Draft first line: I can help configure your autonomous agent's risk controls and Python-based automation scripts. Let's ensure your capital agent is robustly deployed on Solana.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
-### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 1.0/10
+### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
 - Superteam · $5,000 USDC · due 2027-01-11 · 98 submissions/comments
-- Why: Requires building a complex Solana product and driving traffic/volume.
-- Draft first line: Not suitable for solo operator capabilities focused on developer tools and audits.
+- Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
+- Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
-### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 557 submissions/comments
-- Why: Requires video and animation production which is out of scope.
-- Draft first line: Skipping due to video/animation and heavy content creation requirements.
-- Application questions: Add your Raenest Tag (@)
-- Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
-
-### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
+### 3. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
 - Superteam · $1,000 USDC · due 2027-01-19 · 16 submissions/comments
-- Why: Requires producing up to 2-minute videos and community workshop participation.
-- Draft first line: Not a match since video editing and community management are excluded.
+- Why: Requires video content creation and community engagement, not technical development.
+- Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
 
-### 5. [Platform &amp; Security Engineer, RWA Tokenization at Gyld Finance](https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/) — 1.0/10
+### 4. [Platform &amp; Security Engineer, RWA Tokenization at Gyld Finance](https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/) — 1.0/10
 - CryptoJobs
-- Why: Full-time contract role requiring a team/permanent placement.
-- Draft first line: Not suitable as full-time on-site or long-term contract roles are excluded.
+- Why: Full-time role, not a solo operator task.
+- Draft first line: N/A
 - Open: https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/
+
+### 5. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 0.0/10
+- Superteam · $13,000 USDC · due 2026-12-13 · 560 submissions/comments
+- Why: Requires video and animation, which are explicitly outside operator capabilities.
+- Draft first line: N/A
+- Application questions: Add your Raenest Tag (@)
+- Open: https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation
 
 ## Outreach queue — MCP leads
 
 ### 1. [ruvnet/ruflo #5315: memory search ignores .claude-flow/embeddings.json; proposal: multilingual embedding model](https://github.com/ruvnet/ruflo/issues/5315) — 9.5/10
 - ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear embedding dimension bug in MCP/Node ecosystem with exact reproduction steps.
-- Draft comment: Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.
+- Why: Perfect fit for MCP server auditing and Node.js debugging skills.
+- Draft comment: I can audit your embedding model configuration and fix the search-side mismatch. I specialize in MCP server debugging and can provide a patch for this issue.
 - Open: https://github.com/ruvnet/ruflo/issues/5315
-
-### 2. [ruvnet/ruflo #5257: Windows: Codex dual run stops before worker launch with `spawn npx ENOENT` during memory i](https://github.com/ruvnet/ruflo/issues/5257) — 8.2/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/ruvnet/ruflo/issues/5257
-
-### 3. [ruvnet/ruflo #5270: Excessively invasive installation and lack of a comprehensive, safe uninstallation mechani](https://github.com/ruvnet/ruflo/issues/5270) — 7.6/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/ruvnet/ruflo/issues/5270
-
-### 4. [firecrawl/firecrawl-mcp-server #710: Dependency Security & AI Context: hono@4.12.27 OSV advisories + 120k snap](https://github.com/firecrawl/firecrawl-mcp-server/issues/710) — 6.6/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html — I can share the
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/710
 
 ## Scanned
 
@@ -73,12 +54,12 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 5
+- MCP leads: 1
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, The Raenest Global Bounty - Writing, Video & Anima, Build Station: Winter Challenge | Race Updates
+- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, Build Station: Winter Challenge | Race Updates, The Raenest Global Bounty - Writing, Video & Anima
 
 ## Next action
 
-No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
+Open the top paid item, use the draft first line, and submit or reply. Do not wait for another scan if it is due in under 48 hours.

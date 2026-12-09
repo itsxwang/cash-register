@@ -1,8 +1,5 @@
 {
- "alerted": [
-  "mcp:kajisho5/ffmpeg-skill:838",
-  "mcp:ruvnet/ruflo:5315"
- ],
+ "alerted": [],
  "balances": {
   "btc": {
    "sats": 0,
@@ -15,119 +12,67 @@
    "lamports": 0
   }
  },
- "last_run": "2026-12-09T17:02:20Z",
+ "last_run": "2026-12-09T18:07:31Z",
  "scores": {
   "cj:46755028a9ffaa0d": {
-   "pitch": "Not suitable as full-time on-site or long-term contract roles are excluded.",
-   "reason": "Full-time contract role requiring a team/permanent placement.",
+   "pitch": "N/A",
+   "reason": "Full-time role, not a solo operator task.",
    "score": 1.0
   },
-  "mcp:firecrawl/firecrawl-mcp-server:678": {
-   "pitch": "Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set \u2014 running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html \u2014 I can share the",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.3
-  },
-  "mcp:firecrawl/firecrawl-mcp-server:710": {
-   "pitch": "Our zero-config harness also failed on this server (our run: call stage: No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set \u2014 running in keyless mode. firecrawl_scrape ). Public result: https://vedanshio.github.io/mcp-health/server/firecrawl-firecrawl-mcp-server.html \u2014 I can share the",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:kajisho5/ffmpeg-skill:696": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 6.6
-  },
-  "mcp:kajisho5/ffmpeg-skill:838": {
-   "pitch": "Hey! Planning Python 3.11 changes and tool shapes for 5.0 is tricky. I can run an automated MCP handshake and tool audit to ensure your beta-to-stable transition stays clean.",
-   "reason": "Clear Python roadmap issue; ideal for proposing a targeted MCP audit/refactoring fix.",
-   "score": 8.0
-  },
-  "mcp:ruvnet/ruflo:5257": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 8.2
-  },
-  "mcp:ruvnet/ruflo:5270": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/ruvnet-ruflo.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
-   "reason": "Recent setup issue in a repo we already tested",
-   "score": 7.6
-  },
   "mcp:ruvnet/ruflo:5315": {
-   "pitch": "Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.",
-   "reason": "Clear embedding dimension bug in MCP/Node ecosystem with exact reproduction steps.",
+   "pitch": "I can audit your embedding model configuration and fix the search-side mismatch. I specialize in MCP server debugging and can provide a patch for this issue.",
+   "reason": "Perfect fit for MCP server auditing and Node.js debugging skills.",
    "score": 9.5
   },
   "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": {
-   "pitch": "Skipping due to X/Twitter and memecoin/token promotion exclusions.",
-   "reason": "Requires writing an X thread about token launching/memecoins.",
+   "pitch": "N/A",
+   "reason": "Requires X/Twitter marketing and memecoin-related content, which are excluded.",
    "score": 0.0
   },
   "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": {
-   "pitch": "Not a match since video editing and community management are excluded.",
-   "reason": "Requires producing up to 2-minute videos and community workshop participation.",
+   "pitch": "N/A",
+   "reason": "Requires video content creation and community engagement, not technical development.",
    "score": 1.0
   },
   "st:591423c3-bb3e-4f91-8ff0-69f163038ede": {
-   "pitch": "Too heavy on Solana trading mechanics for a quick turnaround.",
-   "reason": "Solana autonomous trading agent challenge exceeds standard pipeline capabilities.",
-   "score": 2.0
+   "pitch": "I can help configure your autonomous agent's risk controls and Python-based automation scripts. Let's ensure your capital agent is robustly deployed on Solana.",
+   "reason": "Technical task involving agent deployment; fits Python/automation skills well.",
+   "score": 6.5
   },
   "st:6506004c-0442-4233-8af1-cf5e26919d71": {
-   "pitch": "Not suitable for solo operator capabilities focused on developer tools and audits.",
-   "reason": "Requires building a complex Solana product and driving traffic/volume.",
-   "score": 1.0
+   "pitch": "I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.",
+   "reason": "Too broad, high competition, and requires long-term business development rather than technical delivery.",
+   "score": 2.0
   },
   "st:b8818072-79a0-4dbf-9091-72d902907757": {
-   "pitch": "Skipping because X/Twitter posting is outside operator capabilities.",
-   "reason": "Requires posting on X/Twitter, which is explicitly not suitable.",
+   "pitch": "N/A",
+   "reason": "Requires X/Twitter marketing, which is explicitly excluded.",
    "score": 0.0
   },
   "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": {
-   "pitch": "Skipping due to video/animation and heavy content creation requirements.",
-   "reason": "Requires video and animation production which is out of scope.",
-   "score": 1.0
+   "pitch": "N/A",
+   "reason": "Requires video and animation, which are explicitly outside operator capabilities.",
+   "score": 0.0
   }
  },
  "seen": {
-  "cj:46755028a9ffaa0d": "2026-12-09T17:02:20Z",
-  "mcp:firecrawl/firecrawl-mcp-server:678": "2026-12-09T17:02:20Z",
-  "mcp:firecrawl/firecrawl-mcp-server:710": "2026-12-09T17:02:20Z",
-  "mcp:kajisho5/ffmpeg-skill:696": "2026-12-09T02:47:15Z",
-  "mcp:kajisho5/ffmpeg-skill:838": "2026-12-09T15:07:18Z",
-  "mcp:ruvnet/ruflo:5257": "2026-12-09T17:02:20Z",
-  "mcp:ruvnet/ruflo:5270": "2026-12-09T17:02:20Z",
-  "mcp:ruvnet/ruflo:5315": "2026-12-09T17:02:20Z",
-  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-09T17:02:20Z",
-  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-09T17:02:20Z",
-  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-09T17:02:20Z",
-  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-09T17:02:20Z",
-  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-09T17:02:20Z",
-  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-09T17:02:20Z"
+  "cj:46755028a9ffaa0d": "2026-12-09T18:07:31Z",
+  "mcp:ruvnet/ruflo:5315": "2026-12-09T18:07:31Z",
+  "st:4a19829a-05ba-43ba-a55e-8f77ec989d6e": "2026-12-09T18:07:31Z",
+  "st:5457fede-a7b9-4a35-9f46-f46b7f870fce": "2026-12-09T18:07:31Z",
+  "st:591423c3-bb3e-4f91-8ff0-69f163038ede": "2026-12-09T18:07:31Z",
+  "st:6506004c-0442-4233-8af1-cf5e26919d71": "2026-12-09T18:07:31Z",
+  "st:b8818072-79a0-4dbf-9091-72d902907757": "2026-12-09T18:07:31Z",
+  "st:b9bb7618-20a9-4df8-ac79-4f26be59709e": "2026-12-09T18:07:31Z"
  },
  "target_scans": {
-  "AgentDeskAI/browser-tools-mcp": "2026-12-09T15:07:08Z",
-  "DeusData/codebase-memory-mcp": "2026-12-09T17:02:13Z",
-  "IvanMurzak/Unity-MCP": "2026-12-09T15:07:14Z",
-  "KnockOutEZ/wigolo": "2026-12-09T15:07:11Z",
-  "achromat-ai/achromat-mcp-server": "2026-12-09T16:07:11Z",
-  "agent-bev/bev-door": "2026-12-09T16:07:12Z",
-  "agenttrust/mcp-server": "2026-12-09T16:07:13Z",
-  "antvis/mcp-server-chart": "2026-12-09T15:07:15Z",
-  "apify/apify-mcp-server": "2026-12-09T17:02:14Z",
-  "autonomous-ai/openharness": "2026-12-09T16:07:10Z",
-  "clidey/whodb": "2026-12-09T15:07:12Z",
-  "czlonkowski/n8n-mcp": "2026-12-09T17:02:14Z",
-  "firecrawl/firecrawl-mcp-server": "2026-12-09T17:02:15Z",
-  "getsentry/MobileBuildMCP": "2026-12-09T15:07:09Z",
-  "kajisho5/ffmpeg-skill": "2026-12-09T15:07:10Z",
-  "koala73/worldmonitor": "2026-12-09T17:02:12Z",
-  "mcp-use/mcp-use": "2026-12-09T17:02:15Z",
-  "menaker/adtest-mcp": "2026-12-09T16:07:12Z",
-  "mksglu/context-mode": "2026-12-09T17:02:13Z",
-  "onehumanbeing/esp32-iphone-agent": "2026-12-09T15:07:13Z",
-  "rooz21/x402": "2026-12-09T16:07:14Z",
-  "ruvnet/ruflo": "2026-12-09T17:02:12Z",
-  "samuelgursky/davinci-resolve-mcp": "2026-12-09T16:07:08Z",
-  "thetahealth/mirobody": "2026-12-09T16:07:09Z"
+  "DeusData/codebase-memory-mcp": "2026-12-09T18:07:09Z",
+  "apify/apify-mcp-server": "2026-12-09T18:07:12Z",
+  "czlonkowski/n8n-mcp": "2026-12-09T18:07:11Z",
+  "firecrawl/firecrawl-mcp-server": "2026-12-09T18:07:15Z",
+  "koala73/worldmonitor": "2026-12-09T18:07:07Z",
+  "mcp-use/mcp-use": "2026-12-09T18:07:14Z",
+  "mksglu/context-mode": "2026-12-09T18:07:10Z",
+  "ruvnet/ruflo": "2026-12-09T18:07:08Z"
  }
 }
