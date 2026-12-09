@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-09T01:07:26Z
+# Ops digest — 2026-12-09T02:07:17Z
 
 ## Money status
 
@@ -42,7 +42,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [ruvnet/ruflo #5315: memory search ignores .claude-flow/embeddings.json; proposal: multilingual embedding model](https://github.com/ruvnet/ruflo/issues/5315) — 9.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Clear embedding dimension bug in MCP/Node ecosystem with exact reproduction steps.
+- Draft comment: Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.
+- Open: https://github.com/ruvnet/ruflo/issues/5315
 
 ## Scanned
 
@@ -50,7 +54,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
@@ -58,4 +62,4 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Next action
 
-No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
+No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
