@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-09T03:07:21Z
+# Ops digest — 2026-12-09T08:09:22Z
 
 ## Money status
 
@@ -9,7 +9,7 @@
 ## Top paid work
 
 ### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 2.0/10
-- Superteam · $500 USDC · due 2026-12-24 · 37 submissions/comments
+- Superteam · $500 USDC · due 2026-12-24 · 39 submissions/comments
 - Why: Solana autonomous trading agent challenge exceeds standard pipeline capabilities.
 - Draft first line: Too heavy on Solana trading mechanics for a quick turnaround.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
@@ -22,7 +22,7 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 535 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 540 submissions/comments
 - Why: Requires video and animation production which is out of scope.
 - Draft first line: Skipping due to video/animation and heavy content creation requirements.
 - Application questions: Add your Raenest Tag (@)
@@ -42,7 +42,11 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [ruvnet/ruflo #5315: memory search ignores .claude-flow/embeddings.json; proposal: multilingual embedding model](https://github.com/ruvnet/ruflo/issues/5315) — 9.5/10
+- ruvnet/ruflo · 81,754 stars · our test stage: handshake
+- Why: Clear embedding dimension bug in MCP/Node ecosystem with exact reproduction steps.
+- Draft comment: Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.
+- Open: https://github.com/ruvnet/ruflo/issues/5315
 
 ## Scanned
 
@@ -50,7 +54,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
@@ -58,4 +62,4 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 
 ## Next action
 
-No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
+No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
