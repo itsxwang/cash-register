@@ -285,8 +285,8 @@
           ? "<div class='panel'><h3>You're in. " +
             (o.tool.billing === "monthly" ? "Your digest starts now." :
              o.tool.id === "mcp-private-report" ? "Your report is queued." : "Your audit is queued.") + "</h3>" +
-            "<p>Email <a href='mailto:" + esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "'>" +
-            esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "</a> with your order id and:</p>" +
+            "<p>Email <a href='mailto:" + esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "'>" +
+            esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "</a> with your order id and:</p>" +
             (o.tool.id === "mcp-private-report"
               ? "<ul><li>the package name and pinned version,</li>" +
                 "<li>required env names and non-secret test values,</li>" +
@@ -365,8 +365,8 @@
       "Include the memo / use the exact amount so your payment can be matched.</p>" +
       (tool.delivery === "email"
         ? "<p class='hint'><strong>After payment:</strong> use the “Email payment details” button in the “Already paid?” panel below, or email " +
-          "<a href='mailto:" + esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "'>" +
-          esc((cat.store || {}).contact_email || "xion.dev7@gmail.com") + "</a>, with your order id and " +
+          "<a href='mailto:" + esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "'>" +
+          esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "</a>, with your order id and " +
           (tool.id === "mcp-private-report"
             ? "the package name, pinned version, and non-secret env names/values. "
             : "your product URL and 3–5 competitors. ") +
@@ -386,7 +386,7 @@
           "<a href='" + abs("/checkout.html?item=bundle") + "'>See the bundle →</a></div>"
         : "") +
       "<p class='hint'>New to paying with crypto? Read the <a href='" + abs("/crypto-guide.html") + "'>4-step payment guide</a> (1 min). " +
-      "Refunds within 7 days — email xion.dev7@gmail.com.</p>" +
+      "Refunds within 7 days — email vedansh.desk@gmail.com.</p>" +
       ivePaidBox(null) +
       "<p class='hint'>Order id: <code id='oid'>" + esc(orderId) + "</code> <button class='btn ghost small' id='reid'>new id</button> " +
       "— write it down, you'll use it on the <a href='" + abs("/status.html") + "'>status page</a>.</p>";
@@ -617,7 +617,7 @@
           "<p class='muted'>Order " + esc(o.order_id) + " · " +
           esc(o.tool.delivery_note || "Delivered by email") + "</p>" +
           "<div class='panel'><h3>Next step: send your details</h3>" +
-          "<p>Email <a href='mailto:xion.dev7@gmail.com'>xion.dev7@gmail.com</a> " +
+          "<p>Email <a href='mailto:vedansh.desk@gmail.com'>vedansh.desk@gmail.com</a> " +
           "with your order id and:</p>" +
           (o.tool.id === "mcp-private-report"
             ? "<ul><li>the package name and pinned version,</li>" +

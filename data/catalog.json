@@ -1,9 +1,9 @@
 {
   "store": {
-    "name": "Xion's Micro Tools",
-    "tagline": "Tiny paid tools for indie devs and crypto freelancers",
-    "url": "https://itsxwang.github.io/cash-register/",
-    "contact_email": "xion.dev7@gmail.com"
+    "name": "CiteSignal",
+    "tagline": "AI visibility audits for agencies, plus crypto-native tools for solo operators",
+    "url": "https://vedanshio.github.io/cash-register/",
+    "contact_email": "vedansh.desk@gmail.com"
   },
   "chains": {
     "eth": {
@@ -26,11 +26,11 @@
     }
   },
   "fx": {
-    "usd_btc": 2.1200364646271915e-05,
-    "usd_eth": 0.0007068836328163658,
-    "usd_sol": 0.01692047377326565,
+    "usd_btc": 2.126483222047378e-05,
+    "usd_eth": 0.0007072435888368672,
+    "usd_sol": 0.0169061707523246,
     "source": "live",
-    "updated_at": "2026-12-09T03:00:04Z"
+    "updated_at": "2026-12-09T03:10:06Z"
   },
   "tools": {
     "crypto-invoice-generator": {
@@ -176,5 +176,5 @@
     "release_file": "cash-register-bundle-v1.1.1.zip"
   },
   "manual_confirm_note": "Payments are confirmed by the founder (manual CSV, assisted by on-chain watchers). Allow a few minutes after paying.",
-  "generated_at": "2026-12-09T03:00:04Z"
+  "generated_at": "2026-12-09T03:10:06Z"
 }
