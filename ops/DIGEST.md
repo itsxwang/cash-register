@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-09T02:47:13Z
+# Ops digest — 2026-12-09T03:07:21Z
 
 ## Money status
 
@@ -22,7 +22,7 @@
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [The Raenest Global Bounty - Writing, Video & Animation Bounty](https://superteam.fun/earn/listing/the-raenest-global-bounty-writing-video-and-animation) — 1.0/10
-- Superteam · $13,000 USDC · due 2026-12-13 · 534 submissions/comments
+- Superteam · $13,000 USDC · due 2026-12-13 · 535 submissions/comments
 - Why: Requires video and animation production which is out of scope.
 - Draft first line: Skipping due to video/animation and heavy content creation requirements.
 - Application questions: Add your Raenest Tag (@)
@@ -42,17 +42,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Clear Python roadmap issue; ideal for proposing a targeted MCP audit/refactoring fix.
-- Draft comment: Hey! Planning Python 3.11 changes and tool shapes for 5.0 is tricky. I can run an automated MCP handshake and tool audit to ensure your beta-to-stable transition stays clean.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
-
-### 2. [kajisho5/ffmpeg-skill #696: Open items re-verified on 4.5.0 (from #470, #539 and #558)](https://github.com/kajisho5/ffmpeg-skill/issues/696) — 6.6/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Recent setup issue in a repo we already tested
-- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html — I can share the run log or exact repro command if that helps narrow it down.
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/696
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
@@ -60,7 +50,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 2
+- MCP leads: 0
 
 ## Human-only
 
@@ -68,4 +58,4 @@
 
 ## Next action
 
-No strong posted work. Post the top outreach comment (after checking it is accurate), then send the same one-paragraph offer to 3 more repos from `ops/targets.json`.
+No strong posted work and no new leads. Spend the session on outbound: 20 MCP/platform companies, one specific observation each, one $249 audit link.
