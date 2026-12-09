@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-09T02:07:17Z
+# Ops digest — 2026-12-09T02:47:13Z
 
 ## Money status
 
@@ -42,11 +42,17 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [ruvnet/ruflo #5315: memory search ignores .claude-flow/embeddings.json; proposal: multilingual embedding model](https://github.com/ruvnet/ruflo/issues/5315) — 9.5/10
-- ruvnet/ruflo · 81,754 stars · our test stage: handshake
-- Why: Clear embedding dimension bug in MCP/Node ecosystem with exact reproduction steps.
-- Draft comment: Hey, I noticed your memory search dimension mismatch bug with `.claude-flow/embeddings.json`. I run a specialized MCP audit service and can pinpoint the exact handshake and embedding serialization fix for $249.
-- Open: https://github.com/ruvnet/ruflo/issues/5315
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Clear Python roadmap issue; ideal for proposing a targeted MCP audit/refactoring fix.
+- Draft comment: Hey! Planning Python 3.11 changes and tool shapes for 5.0 is tricky. I can run an automated MCP handshake and tool audit to ensure your beta-to-stable transition stays clean.
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+
+### 2. [kajisho5/ffmpeg-skill #696: Open items re-verified on 4.5.0 (from #470, #539 and #558)](https://github.com/kajisho5/ffmpeg-skill/issues/696) — 6.6/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Recent setup issue in a repo we already tested
+- Draft comment: Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html — I can share the run log or exact repro command if that helps narrow it down.
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/696
 
 ## Scanned
 
@@ -54,7 +60,7 @@
 - CryptoJobs: 1
 - GitHub bounties: 0
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 2
 
 ## Human-only
 
