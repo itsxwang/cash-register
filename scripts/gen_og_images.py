@@ -36,8 +36,8 @@ def sg_font(size, weight):
 
 IMAGES = {
     "home": {
-        "title": "Xion's Micro Tools",
-        "subtitle": "Tiny paid tools · crypto checkout",
+        "title": "CiteSignal",
+        "subtitle": "AI visibility audits · crypto-native tools",
     },
     "bundle": {
         "title": "Lifetime bundle — all 3 tools",
@@ -102,7 +102,7 @@ def gen(name, title, subtitle):
     f_tag = sg_font(30, "Bold")
     f_small = sg_font(24, "Regular")
 
-    d.text((80, 64), "XION'S MICRO TOOLS", font=f_brand, fill=MUTED)
+    d.text((80, 64), "CITESIGNAL", font=f_brand, fill=MUTED)
 
     y = 200
     for ln in wrap(d, title, f_title, W - 160):

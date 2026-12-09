@@ -22,7 +22,7 @@
    "score": 1.0
   },
   "mcp:kajisho5/ffmpeg-skill:696": {
-   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://itsxwang.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
+   "pitch": "Our zero-config harness also failed on this server (our run: handshake stage). Public result: https://vedanshio.github.io/mcp-health/server/kajisho5-ffmpeg-skill.html \u2014 I can share the run log or exact repro command if that helps narrow it down.",
    "reason": "Recent setup issue in a repo we already tested",
    "score": 6.6
   },

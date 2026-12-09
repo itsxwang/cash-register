@@ -1,7 +1,7 @@
 # Search discovery status
 
-Store: https://itsxwang.github.io/cash-register/
-Property in Google Search Console (URL-prefix): `https://itsxwang.github.io/cash-register/`
+Store: https://vedanshio.github.io/cash-register/
+Property in Google Search Console (URL-prefix): `https://vedanshio.github.io/cash-register/`
 Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do not remove).
 
 ## 2026-12-06 fixes
@@ -55,5 +55,5 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
    sitemap is read.
 3. Re-run IndexNow only when pages are added or materially changed (not on a schedule — repeated
    submissions of unchanged URLs are against IndexNow guidance).
-4. The MCP Health Index (https://itsxwang.github.io/mcp-health/) is already indexed and every
+4. The MCP Health Index (https://vedanshio.github.io/mcp-health/) is already indexed and every
    server page links to the `$19` checkout; that funnel needs no SEO work.

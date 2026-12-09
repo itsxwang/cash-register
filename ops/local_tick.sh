@@ -31,7 +31,7 @@ PY
 fi
 
 # publish_issue() needs the repo slug; Actions sets this automatically.
-export GITHUB_REPOSITORY="${GITHUB_REPOSITORY:-itsxwang/cash-register}"
+export GITHUB_REPOSITORY="${GITHUB_REPOSITORY:-vedanshio/cash-register}"
 
 mkdir -p ops
 {

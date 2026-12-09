@@ -14,14 +14,14 @@ emails you a digest:
   checkable.
 
 Sample digest (real engine answers, our demo brand):
-https://itsxwang.github.io/citation-monitor/ — baseline week: competitors
+https://vedanshio.github.io/citation-monitor/ — baseline week: competitors
 cited in 25/36 answers, demo brand at 0/36. That gap is the product.
 
 ## Getting started (2 minutes)
 
 1. Keep this zip (it's your receipt's download — the digest itself arrives by
    email, you don't run anything).
-2. Reply to your payment-report email (or email xion.dev7@gmail.com from the
+2. Reply to your payment-report email (or email vedansh.desk@gmail.com from the
    address where you want the digest) with:
    - your **product URL**,
    - **3–5 competitor names** (or "find them" and we will),
@@ -45,5 +45,5 @@ dunning, no lock-in.
 
 ## Support
 
-Email xion.dev7@gmail.com (usually same-day). Refunds within 7 days of
+Email vedansh.desk@gmail.com (usually same-day). Refunds within 7 days of
 payment, no questions.

@@ -408,7 +408,7 @@ def write_catalog(*, cfg: dict | None = None, site_dir: str | Path | None = None
     chain_id = get_path(cfg, "addresses.eth_chain_id", 8453)
     catalog = {
         "store": {
-            "name": get_path(cfg, "store.name", "Micro Tools"),
+            "name": get_path(cfg, "store.name", "CiteSignal"),
             "tagline": get_path(cfg, "store.tagline", ""),
             "url": get_path(cfg, "store.url", ""),
             "contact_email": get_path(cfg, "store.contact_email", ""),

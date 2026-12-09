@@ -36,7 +36,7 @@ STATE_PATH = ROOT / "state.json"
 DIGEST_PATH = ROOT / "DIGEST.md"
 TARGETS_PATH = ROOT / "targets.json"
 
-UA = "xion-ops-worker/1.0 (+https://itsxwang.github.io/mcp-health/)"
+UA = "citesignal-ops-worker/1.0 (+https://vedanshio.github.io/mcp-health/)"
 BTC_ADDRESS = "bc1qrqsg3jfedsljtnuhp5vw4cpgmxj6myvfd7ryhp"
 SOL_ADDRESS = "9kAAxiK2jc2DgZojDhkkQ7dQhTVbyyWQThMXLecaLtGt"
 ETH_ADDRESS = "0x45DF2a94A66B948CFd167EE60d3cA682ba61d575"
@@ -403,7 +403,7 @@ def heuristic_score(item: dict) -> tuple[float, str, str]:
         err = (item.get("test_error") or "").strip()
         detail = f" (our run: {item.get('stage')} stage{': ' + err[:90] if err else ''})"
         pitch = ("Our zero-config harness also failed on this server" + detail +
-                 f". Public result: https://itsxwang.github.io/mcp-health/server/{item.get('slug', '')}.html "
+                 f". Public result: https://vedanshio.github.io/mcp-health/server/{item.get('slug', '')}.html "
                  "— I can share the run log or exact repro command if that helps narrow it down.")
         return score, "Recent setup issue in a repo we already tested", pitch[:280]
     score = 3.0
@@ -426,7 +426,7 @@ def heuristic_score(item: dict) -> tuple[float, str, str]:
         score -= 3.0
     score = max(0.0, min(10.0, score))
     reason = "Fits existing MCP/AI/automation work" if score >= 6 else "Weak fit or low expected value"
-    pitch = "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://itsxwang.github.io/mcp-health/"
+    pitch = "I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/"
     return round(score, 1), reason, pitch
 
 
@@ -654,7 +654,7 @@ def publish_issue(digest: str, top: list[dict], state: dict) -> None:
                 urllib.request.urlopen(req, timeout=30).read()
                 state.setdefault("alerted", []).append(new_alert["id"])
         else:
-            body = {"title": f"Ops digest — {now().strftime('%Y-%m-%d')}", "body": digest, "assignees": ["itsxwang"]}
+            body = {"title": f"Ops digest — {now().strftime('%Y-%m-%d')}", "body": digest, "assignees": ["vedanshio"]}
             req = urllib.request.Request(
                 f"{api}/issues", data=json.dumps(body).encode(), method="POST",
                 headers={**headers, "Content-Type": "application/json"})

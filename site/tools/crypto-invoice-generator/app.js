@@ -372,7 +372,7 @@
     location.reload();
   });
   $("#btn-example").addEventListener("click", function () {
-    state.seller = { name: "Xion Dev Studio", email: "founder@xiondev.xyz", website: "https://xiondev.xyz", address: "Remote — worldwide" };
+    state.seller = { name: "CiteSignal", email: "vedansh.desk@gmail.com", website: "https://vedanshio.github.io/cash-register/", address: "Remote — worldwide" };
     state.client = { name: "Acme DAO LLC", email: "ap@acme.xyz", address: "789 Market St\nWilmington, DE" };
     state.meta.currency = "ETH";
     state.items = [

@@ -219,7 +219,7 @@ def main() -> None:
           "tglink" not in store_js and "t.me/" not in store_js)
     catalog_store = json.loads(cat_path.read_text())["store"]
     check("catalog carries the real contact email",
-          catalog_store["contact_email"] == "xion.dev7@gmail.com")
+          catalog_store["contact_email"] == "vedansh.desk@gmail.com")
     check("catalog has no contact_telegram", "contact_telegram" not in catalog_store)
     check("config has no contact_telegram key", "contact_telegram" not in cfg["store"])
 
@@ -369,7 +369,7 @@ def main() -> None:
           and "Save $17" not in idx_text)
     check("unified footnav footers (4 links + support email)",
           all("footnav" in p.read_text(encoding="utf-8") for p in pages)
-          and all("xion.dev7@gmail.com" in p.read_text(encoding="utf-8") for p in pages))
+          and all("vedansh.desk@gmail.com" in p.read_text(encoding="utf-8") for p in pages))
 
     db_file = db.db_path()
     check("db file exists", db_file.exists(), str(db_file))
