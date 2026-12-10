@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-10T12:07:20Z
+# Ops digest — 2026-12-10T14:07:28Z
 
 ## Money status
 
@@ -16,13 +16,13 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 98 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 99 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
 ### 3. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 24 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 25 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -41,7 +41,12 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
 ## Scanned
 
@@ -49,7 +54,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
