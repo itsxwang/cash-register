@@ -45,7 +45,12 @@ mkdir -p ops
     echo "no ops changes to commit"
   else
     git commit -m "ops: local keyed run $(date -u +%FT%TZ)" >/dev/null
-    git pull --rebase --autostash origin main >/dev/null 2>&1 || true
+    # A conflicting pull must not leave the checkout mid-rebase; the old
+    # `|| true` did exactly that and silently blocked every later push.
+    if ! git pull --rebase --autostash origin main >/dev/null 2>&1; then
+      echo "pull --rebase failed; aborting rebase to keep checkout usable"
+      git rebase --abort >/dev/null 2>&1 || true
+    fi
     git push origin HEAD:main >/dev/null 2>&1 || echo "push failed (will retry next hour)"
   fi
 } >> ops/cron.log 2>&1

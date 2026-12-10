@@ -69,3 +69,13 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   using the existing keys at `cash-register/f1716ad68b7543aaad3fb5183d77e8a5.txt`
   and `citation-monitor/fdcc154932fcfc8fa2dd84a0b18fa29c.txt`.
 - Old `itsxwang.github.io` properties remain in GSC for history; do not delete.
+
+## 2026-12-10 recheck
+
+- Both URL-prefix properties (`cash-register`, `citation-monitor`) still show `/sitemap.xml`
+  submitted **Dec 9**, last read **12/9/26**, status **"Couldn't fetch"**, **0 discovered pages**.
+- Live check 2026-12-10T10:25Z: store sitemap returns **HTTP 200**, `application/xml`,
+  14 URLs; citation sitemap returns **HTTP 200**, 4 URLs. Both parse as valid XML and are
+  referenced correctly from `robots.txt`.
+- No server-side error found. Keep waiting for Google's retry; if it is still failing on
+  **2026-12-11**, remove and re-submit each sitemap in GSC to clear the cached failure.
