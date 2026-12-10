@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-10T14:07:28Z
+# Ops digest — 2026-12-10T15:07:18Z
 
 ## Money status
 
@@ -21,36 +21,36 @@
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
-### 3. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 25 submissions/comments
+### 3. [Superteam UK Internships with Startups](https://superteam.fun/earn/listing/superteam-uk-internships-with-startups) — 1.0/10
+- Superteam · $1,000 USDG · due 2027-02-13 · 0 submissions/comments
+- Why: Vague internship program, mostly unpaid, requires emailing a startup matchmaker instead of a direct paid task.
+- Draft first line: Not suitable for an independent solo operator seeking direct paid technical deliverables within 3 days.
+- Application questions: Have you ensured that your submission link is publicly accessible?
+- Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
+
+### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
+- Superteam · $1,000 USDC · due 2027-01-19 · 26 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
 
-### 4. [Platform &amp; Security Engineer, RWA Tokenization at Gyld Finance](https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/) — 1.0/10
+### 5. [Platform &amp; Security Engineer, RWA Tokenization at Gyld Finance](https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/) — 1.0/10
 - CryptoJobs
 - Why: Full-time role, not a solo operator task.
 - Draft first line: N/A
 - Open: https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/
 
-### 5. [🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo](https://github.com/alfrexo95/bounty-bot/issues/132) — 1.0/10
-- GitHub bounty · $3,000 USD · 1 submissions/comments
-- Why: Web3 hardware tensor compiler task. Far outside solo MCP/Python/scraping scope.
-- Draft first line: Not suited for this deep hardware ML compiler task. We focus strictly on MCP, Python pipelines, and AI visibility audits.
-- Open: https://github.com/alfrexo95/bounty-bot/issues/132
-
 ## Outreach queue — MCP leads
 
-### 1. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
-- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
-- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
-- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
-- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
-- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
+### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
+- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
+- Why: Directly touches Python and MCP tool design planning, perfectly aligning with operator audit skills.
+- Draft comment: Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?
+- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
 
 ## Scanned
 
-- Superteam: 6
+- Superteam: 7
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
@@ -58,7 +58,7 @@
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, Build Station: Winter Challenge | Race Updates
+- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
 
 ## Next action
 
