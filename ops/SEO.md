@@ -57,3 +57,15 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
    submissions of unchanged URLs are against IndexNow guidance).
 4. The MCP Health Index (https://vedanshio.github.io/mcp-health/) is already indexed and every
    server page links to the `$19` checkout; that funnel needs no SEO work.
+
+## 2026-12-09 rebrand — GSC + IndexNow
+- Added and auto-verified (HTML file) URL-prefix properties for
+  `https://vedanshio.github.io/cash-register/` and
+  `https://vedanshio.github.io/citation-monitor/` in Search Console. Both used the
+  existing `google9f09114e25b7f264.html` verification file.
+- Submitted `sitemap.xml` for both new properties (status showed "Couldn't fetch"
+  on first submit; Google retries — recheck 2026-12-10).
+- IndexNow re-submitted the 14 changed store URLs and 4 citation URLs (HTTP 202)
+  using the existing keys at `cash-register/f1716ad68b7543aaad3fb5183d77e8a5.txt`
+  and `citation-monitor/fdcc154932fcfc8fa2dd84a0b18fa29c.txt`.
+- Old `itsxwang.github.io` properties remain in GSC for history; do not delete.
