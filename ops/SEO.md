@@ -93,3 +93,10 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   sitemap" for this property, so re-submitting the same URL was the cleanest reset.
 - Next: recheck in 24–48h. A successful read should replace "Couldn't fetch" with
   "Success" and show 14 / 4 discovered pages.
+
+## 2026-12-11 citation-monitor deploy
+- The corrected W46 digest (41 valid of 72 attempted; 31 Gemini failures excluded) was
+  already on `main` but not on the live Pages branch. Ran
+  `venture-01-citation-monitor/scripts/publish_site.sh` to publish `site/` to `gh-pages`.
+- Live check 2026-12-11T09:36Z: `digest-2026-W46.html` shows **41** answers analyzed,
+  **of 72 attempted · 31 failed (excluded)**; `last-modified` advanced to 09:35Z.
