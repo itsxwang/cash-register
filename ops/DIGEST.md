@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-11T00:23:32Z
+# Ops digest — 2026-12-11T09:07:24Z
 
 ## Money status
 
@@ -8,37 +8,37 @@
 
 ## Top paid work
 
-### 1. [Create & Earn with Transit: Share Your Trading Experience](https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience) — 9.5/10
-- Superteam · $1,000 USDC · due 2026-12-28 · 10 submissions/comments
-- Why: Fits existing MCP/AI/automation work
-- Draft first line: I can deliver this with a tested, reproducible result. Here is the closest relevant work: https://vedanshio.github.io/mcp-health/
-- Open: https://superteam.fun/earn/listing/create-and-earn-with-transit-share-your-trading-experience
-
-### 2. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
+### 1. [Build an Autonomous Capital Agent on Solana & Compete for $500 in Rewards](https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards) — 6.5/10
 - Superteam · $500 USDC · due 2026-12-24 · 40 submissions/comments
 - Why: Technical task involving agent deployment; fits Python/automation skills well.
 - Draft first line: I can help configure your autonomous agent's risk controls and Python-based automation scripts. Let's ensure your capital agent is robustly deployed on Solana.
 - Application questions: Share your agent wallet adress + any transaction link on Solana explorer / solscan if rele
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
-### 3. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 100 submissions/comments
+### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
+- Superteam · $5,000 USDC · due 2027-01-11 · 102 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
 
-### 4. [Superteam UK Internships with Startups](https://superteam.fun/earn/listing/superteam-uk-internships-with-startups) — 1.0/10
+### 3. [Superteam UK Internships with Startups](https://superteam.fun/earn/listing/superteam-uk-internships-with-startups) — 1.0/10
 - Superteam · $1,000 USDG · due 2027-02-13 · 0 submissions/comments
 - Why: Vague internship program, mostly unpaid, requires emailing a startup matchmaker instead of a direct paid task.
 - Draft first line: Not suitable for an independent solo operator seeking direct paid technical deliverables within 3 days.
 - Application questions: Have you ensured that your submission link is publicly accessible?
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
-### 5. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 29 submissions/comments
+### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
+- Superteam · $1,000 USDC · due 2027-01-19 · 41 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
+
+### 5. [Platform &amp; Security Engineer, RWA Tokenization at Gyld Finance](https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/) — 1.0/10
+- CryptoJobs
+- Why: Full-time role, not a solo operator task.
+- Draft first line: N/A
+- Open: https://cryptocurrencyjobs.co/engineering/gyld-finance-platform-security-engineer-rwa-tokenization/
 
 ## Outreach queue — MCP leads
 
@@ -50,11 +50,11 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 0
+- MCP leads: 1
 
 ## Human-only
 
-- Superteam requires a logged-in submission for: Create & Earn with Transit: Share Your Trading Exp, Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
+- Superteam requires a logged-in submission for: Build an Autonomous Capital Agent on Solana & Comp, MultiHopper Build & Route Challenge | Up to $50,00, Superteam UK Internships with Startups, Build Station: Winter Challenge | Race Updates
 
 ## Next action
 
