@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-11T11:07:16Z
+# Ops digest — 2026-12-11T12:07:23Z
 
 ## Money status
 
@@ -16,7 +16,7 @@
 - Open: https://superteam.fun/earn/listing/build-an-autonomous-capital-agent-on-solana-and-compete-for-dollar500-in-rewards
 
 ### 2. [MultiHopper Build & Route Challenge | Up to $50,000 + Revenue Share](https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1) — 2.0/10
-- Superteam · $5,000 USDC · due 2027-01-11 · 102 submissions/comments
+- Superteam · $5,000 USDC · due 2027-01-11 · 103 submissions/comments
 - Why: Too broad, high competition, and requires long-term business development rather than technical delivery.
 - Draft first line: I can build the backend automation for your MultiHopper integration. Let's focus on the technical execution of your routing logic to ensure reliable onchain transaction flow.
 - Open: https://superteam.fun/earn/listing/multihopper-build-and-route-challenge-up-to-dollar50000-revenue-share-1
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 44 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 45 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,11 +42,7 @@
 
 ## Outreach queue — MCP leads
 
-### 1. [kajisho5/ffmpeg-skill #838: Plan: what 5.0 carries (Python 3.11 floor, fewer tools, one shape for "not measure](https://github.com/kajisho5/ffmpeg-skill/issues/838) — 8.0/10
-- kajisho5/ffmpeg-skill · 5,565 stars · our test stage: handshake
-- Why: Directly touches Python and MCP tool design planning, perfectly aligning with operator audit skills.
-- Draft comment: Hey! Planning 5.0's breaking changes and tool contracts in FFmpeg-skill is tricky. Want an automated audit script to validate your new tool schemas and Python 3.11 compatibility before release?
-- Open: https://github.com/kajisho5/ffmpeg-skill/issues/838
+No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
 
 ## Scanned
 
