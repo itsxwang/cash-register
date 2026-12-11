@@ -190,6 +190,23 @@
     return out;
   }
 
+  /* Keep the checkout id stable across reloads. A buyer who reloads must not
+   * lose the memo/QR they already sent; a fresh id is only generated after a
+   * report is sent or the buyer explicitly asks for a new id. */
+  function pendingKey(tool) { return "cr.pending." + tool.id; }
+  function readPendingId(tool) {
+    try {
+      var v = localStorage.getItem(pendingKey(tool));
+      return /^CR-[A-Z2-9]{8}$/.test(v || "") ? v : null;
+    } catch (e) { return null; }
+  }
+  function writePendingId(tool, id) {
+    try { localStorage.setItem(pendingKey(tool), id); } catch (e) {}
+  }
+  function clearPendingId(tool) {
+    try { localStorage.removeItem(pendingKey(tool)); } catch (e) {}
+  }
+
   /* ---- payment URI builders (mirror payments/uris.py) ----------------
    * Asset policy: native ETH (EIP-681 value), native SOL, native BTC only.
    * ------------------------------------------------------------------ */
@@ -338,7 +355,8 @@
   function renderSelfServe(cat, tool) {
     var root = $("[data-checkout]");
     var chains = (tool.chains && tool.chains.length ? tool.chains : Object.keys(cat.chains));
-    var orderId = newOrderId();
+    var orderId = readPendingId(tool) || newOrderId();
+    writePendingId(tool, orderId);
     var fx = cat.fx || {};
 
     root.innerHTML =
@@ -434,7 +452,8 @@
     refresh();
     $("#chainpick").addEventListener("change", refresh);
     $("#reid").addEventListener("click", function () {
-      orderId = newOrderId(); $("#oid").textContent = orderId; refresh();
+      orderId = newOrderId(); writePendingId(tool, orderId);
+      $("#oid").textContent = orderId; refresh();
     });
 
     wireCopyButtons();
@@ -443,7 +462,8 @@
       tool: tool, chain: state.chain,
       chain_text: function () { return state.chain; },
       amount_text: function () { return state.amountText; },
-      self_serve: true
+      self_serve: true,
+      on_report: function () { clearPendingId(tool); }
     });
   }
 
@@ -505,14 +525,29 @@
       var el = $(sel); if (el) el.addEventListener("input", refreshLinks);
     });
     refreshLinks();
-    if (cp) cp.addEventListener("click", function () { copyText(body(), cp); });
 
-    // remember order locally for the status page
-    try {
-      var mine = JSON.parse(localStorage.getItem("cr.myorders") || "[]");
-      mine.unshift({ id: currentId(), tool: o.tool.name, at: new Date().toISOString() });
-      localStorage.setItem("cr.myorders", JSON.stringify(mine.slice(0, 20)));
-    } catch (e) {}
+    // Only remember an order once the buyer actually reports/copies it — not
+    // on every page view, and not before they have committed to a memo.
+    function remember() {
+      try {
+        var id = currentId();
+        var mine = JSON.parse(localStorage.getItem("cr.myorders") || "[]");
+        if (!mine.some(function (m) { return m.id === id; })) {
+          mine.unshift({ id: id, tool: o.tool.name, at: new Date().toISOString() });
+          localStorage.setItem("cr.myorders", JSON.stringify(mine.slice(0, 20)));
+        }
+      } catch (e) {}
+    }
+    function reported() {
+      remember();
+      if (o.on_report) setTimeout(o.on_report, 800);
+    }
+    if (mailto) mailto.addEventListener("click", reported);
+    if (cp) cp.addEventListener("click", function () {
+      copyText(body(), cp);
+      reported();
+    });
+
     return refreshLinks;
   }
 
