@@ -1,4 +1,4 @@
-# Ops digest — 2026-12-11T09:07:24Z
+# Ops digest — 2026-12-11T10:07:15Z
 
 ## Money status
 
@@ -29,7 +29,7 @@
 - Open: https://superteam.fun/earn/listing/superteam-uk-internships-with-startups
 
 ### 4. [Build Station: Winter Challenge | Race Updates](https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates) — 1.0/10
-- Superteam · $1,000 USDC · due 2027-01-19 · 41 submissions/comments
+- Superteam · $1,000 USDC · due 2027-01-19 · 43 submissions/comments
 - Why: Requires video content creation and community engagement, not technical development.
 - Draft first line: N/A
 - Open: https://superteam.fun/earn/listing/build-station-winter-challenge-race-updates
@@ -42,7 +42,19 @@
 
 ## Outreach queue — MCP leads
 
-No lead scored 5+/10 this run. Automated setup reports are not buyers; do not chase them.
+### 1. [apify/apify-mcp-server #2023: fix: Failed Actor MCP connection gets two different tool statuses](https://github.com/apify/apify-mcp-server/issues/2023) — 9.0/10
+- apify/apify-mcp-server · 16,283 stars · our test stage: handshake
+- Captured error: `ERROR APIFY_TOKEN is required but not set in the environment variables or in ~/.apify/auth.json APIFY_TOKEN is required but not set in the environment variables`
+- Why: High-value bug in a core MCP server; clear technical scope perfect for a targeted audit.
+- Draft comment: This inconsistency in tool status reporting is a classic edge case. I can audit your `withRemoteMcpClient` implementation to normalize these error states and ensure your MCP server handles connection failures gracefully.
+- Open: https://github.com/apify/apify-mcp-server/issues/2023
+
+### 2. [firecrawl/firecrawl-mcp-server #815: firecrawl_scrape: structuredContent fails outputSchema (additionalPropert](https://github.com/firecrawl/firecrawl-mcp-server/issues/815) — 8.0/10
+- firecrawl/firecrawl-mcp-server · 7,823 stars · our test stage: call
+- Captured error: `No FIRECRAWL_API_KEY or FIRECRAWL_API_URL set — running in keyless mode. firecrawl_scrape and firecrawl_search are free (rate-limited per IP) against the Firecr`
+- Why: Output schema validation bug on hosted MCP server. Direct fit for MCP testing/auditing.
+- Draft comment: This outputSchema validation error with additionalProperties usually stems from strict JSON schema definitions in tool responses. We can audit and patch your MCP tool definitions quickly.
+- Open: https://github.com/firecrawl/firecrawl-mcp-server/issues/815
 
 ## Scanned
 
@@ -50,7 +62,7 @@ No lead scored 5+/10 this run. Automated setup reports are not buyers; do not ch
 - CryptoJobs: 1
 - GitHub bounties: 2
 - HN hiring: 0
-- MCP leads: 1
+- MCP leads: 3
 
 ## Human-only
 
