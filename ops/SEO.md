@@ -79,3 +79,17 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   referenced correctly from `robots.txt`.
 - No server-side error found. Keep waiting for Google's retry; if it is still failing on
   **2026-12-11**, remove and re-submit each sitemap in GSC to clear the cached failure.
+
+## 2026-12-11 recheck + resubmit
+
+- Both properties still showed **Submitted Dec 9**, **Last read 12/9/26**,
+  **"Couldn't fetch"**, **0 discovered pages** — Google had not retried.
+- Live check 2026-12-11T09:30Z: store sitemap **HTTP 200**, `application/xml`, 2,118 bytes,
+  14 URLs; citation sitemap **HTTP 200**, `application/xml`, 755 bytes, 4 URLs. Both valid.
+- Re-submitted `/sitemap.xml` for both properties via GSC at ~09:33Z. GSC now shows
+  **Submitted Dec 11, 2026** and "Sitemap submitted successfully"; the status cell still
+  caches "Couldn't fetch" until Google re-reads it.
+- Removed nothing: the row overflow menu in the current GSC UI does not expose "Remove
+  sitemap" for this property, so re-submitting the same URL was the cleanest reset.
+- Next: recheck in 24–48h. A successful read should replace "Couldn't fetch" with
+  "Success" and show 14 / 4 discovered pages.
