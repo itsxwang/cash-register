@@ -41,6 +41,64 @@
 
   function money(n) { return "$" + Number(n).toFixed(2); }
 
+  /* Email-delivered tools: one source of truth for the brief and turnaround,
+   * so checkout, order status, and download pages match the product page. */
+  function emailBriefItems(tool) {
+    if (tool.id === "mcp-private-report") return [
+      "the package name and pinned version",
+      "required env names and non-secret test values",
+      "the inbox that should receive the report"
+    ];
+    if (tool.id === "agency-audit-white-label") return [
+      "the brand URL",
+      "3–5 competitor names",
+      "your logo file",
+      "the cover name",
+      "the delivery inbox"
+    ];
+    if (tool.id === "agency-audit-white-label-3") return [
+      "the 3 brand URLs",
+      "3–5 competitor names for each brand",
+      "your logo file",
+      "the cover names",
+      "the delivery inbox"
+    ];
+    if (tool.billing === "monthly") return [
+      "the product or brand URL to track",
+      "3–5 competitor names",
+      "the inbox that should receive the digest"
+    ];
+    return [
+      "the product or brand URL to track",
+      "3–5 competitor names",
+      "the inbox that should receive the report"
+    ];
+  }
+
+  function emailBriefPhrase(tool) {
+    var items = emailBriefItems(tool);
+    return items.slice(0, -1).join(", ") + " and " + items[items.length - 1];
+  }
+
+  function emailPromise(tool) {
+    if (tool.billing === "monthly") return "First digest within 7 days, then every Monday.";
+    var note = String(tool.delivery_note || "").trim();
+    if (note) {
+      var i = note.indexOf(". ");
+      return i > 0 ? note.slice(0, i + 1) : note;
+    }
+    if (tool.id === "mcp-private-report") return "Delivered by email within 2 business days.";
+    return "Your one-time audit is delivered within 3 business days.";
+  }
+
+  function emailStepLabel(tool) {
+    if (tool.billing === "monthly") return "First digest queued (email within 7 days)";
+    if (tool.id === "mcp-private-report") return "Report queued (email within 2 business days)";
+    if (tool.id === "agency-audit-white-label") return "Report queued (email within 48 hours)";
+    if (tool.id === "agency-audit-white-label-3") return "Reports queued (email within 5 business days)";
+    return "Audit queued (email within 3 business days)";
+  }
+
   /* ------------------------------------------------------------------ */
   /* demo-mode banner: addresses still placeholders                      */
   /* ------------------------------------------------------------------ */
@@ -304,23 +362,9 @@
              o.tool.id === "mcp-private-report" ? "Your report is queued." : "Your audit is queued.") + "</h3>" +
             "<p>Email <a href='mailto:" + esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "'>" +
             esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "</a> with your order id and:</p>" +
-            (o.tool.id === "mcp-private-report"
-              ? "<ul><li>the package name and pinned version,</li>" +
-                "<li>required env names and non-secret test values,</li>" +
-                "<li>the inbox that should receive the report.</li></ul>"
-              : "<ul><li>the product or brand URL to track,</li>" +
-                "<li>3–5 competitor names,</li>" +
-                "<li>the inbox that should receive the " +
-                (o.tool.billing === "monthly" ? "digest" : "report") + ".</li></ul>") +
-            "<p class='hint'>" +
-            (o.tool.id === "mcp-private-report"
-              ? esc(o.tool.delivery_note || "Delivered by email within 2 business days.")
-              : (o.tool.billing === "monthly"
-                  ? "First digest within 7 days, then every Monday. "
-                  : "Your audit is delivered within 3 business days. ") +
-                "Order " + esc(o.order_id) + " is your receipt" +
-                (o.tool.delivery_note ? " — " + esc(o.tool.delivery_note).replace(/\.$/, "") : "") + ".") +
-            "</p></div>"
+            "<ul>" + emailBriefItems(o.tool).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
+            "<p class='hint'>" + esc(emailPromise(o.tool)) +
+            " Order " + esc(o.order_id) + " is your receipt.</p></div>"
           : o.status === "paid" && o.download
           ? "<div class='panel'><h3>You're in. Download:</h3>" +
             "<a class='btn' id='dl' href='" + esc(abs(o.download.url)) + "'>Download " + esc(o.tool.name) + "</a>" +
@@ -385,21 +429,15 @@
         ? "<p class='hint'><strong>After payment:</strong> use the “Email payment details” button in the “Already paid?” panel below, or email " +
           "<a href='mailto:" + esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "'>" +
           esc((cat.store || {}).contact_email || "vedansh.desk@gmail.com") + "</a>, with your order id and " +
-          (tool.id === "mcp-private-report"
-            ? "the package name, pinned version, and non-secret env names/values. "
-            : "your product URL and 3–5 competitors. ") +
-          (tool.billing === "monthly"
-            ? "First digest within 7 days, then every Monday."
-            : tool.id === "mcp-private-report"
-              ? "Your report is delivered within 2 business days."
-              : "Your one-time audit is delivered within 3 business days.") + "</p>"
+          esc(emailBriefPhrase(tool)) + ". " +
+          esc(emailPromise(tool)) + "</p>"
         : "") +
       "</div><div class='qrbox'><div class='qr' id='qrhost'></div><p class='hint'>scan with your wallet</p></div></div>" +
       (tool.id === "citation-audit-once"
         ? "<div class='upsell'>🔁 <strong>Want this every week?</strong> The weekly Citation Monitor is $19/month — " +
           "same 36 questions, tracked week over week. " +
           "<a href='" + abs("/tools/citation-monitor-weekly-digest/") + "'>See the weekly plan →</a></div>"
-        : tool.id !== "bundle"
+        : ["crypto-invoice-generator", "cron-ping-monitor", "telegram-broadcaster"].indexOf(tool.id) >= 0
         ? "<div class='upsell'>💎 <strong>Get all 3 tools for $39</strong> — one payment, lifetime updates. " +
           "<a href='" + abs("/checkout.html?item=bundle") + "'>See the bundle →</a></div>"
         : "") +
@@ -595,13 +633,7 @@
         { key: "created", label: "Order created — payment details issued", done: true },
         { key: "sent", label: "You sent the payment (exact amount + memo)", done: o.status !== "awaiting_payment" },
         { key: "confirmed", label: "Founder confirmed (manual CSV / on-chain watcher)", done: o.status === "paid" || o.status === "delivered" },
-        { key: "download", label: emailDelivery
-            ? (o.tool.billing === "monthly"
-                ? "First digest queued (email within 7 days)"
-                : o.tool.id === "mcp-private-report"
-                  ? "Report queued (email within 2 business days)"
-                  : "Audit queued (email within 3 business days)")
-            : "Download link unlocked",
+        { key: "download", label: emailDelivery ? emailStepLabel(o.tool) : "Download link unlocked",
           done: o.status === "paid" || o.status === "delivered" }
       ];
       root.innerHTML =
@@ -654,21 +686,9 @@
           "<div class='panel'><h3>Next step: send your details</h3>" +
           "<p>Email <a href='mailto:vedansh.desk@gmail.com'>vedansh.desk@gmail.com</a> " +
           "with your order id and:</p>" +
-          (o.tool.id === "mcp-private-report"
-            ? "<ul><li>the package name and pinned version,</li>" +
-              "<li>required env names and non-secret test values,</li>" +
-              "<li>the inbox that should receive the report.</li></ul>"
-            : "<ul><li>the product or brand URL to track,</li>" +
-              "<li>3–5 competitor names,</li>" +
-              "<li>the inbox that should receive the " +
-              (o.tool.billing === "monthly" ? "digest" : "report") + ".</li></ul>") +
-          "<p class='hint'>" +
-          (o.tool.id === "mcp-private-report"
-            ? "Delivered by email within 2 business days. "
-            : o.tool.billing === "monthly"
-              ? "First digest within 7 days, then every Monday. "
-              : "Your audit is delivered within 3 business days. ") +
-          "Order " + esc(o.order_id) + " is your receipt.</p></div>" +
+          "<ul>" + emailBriefItems(o.tool).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
+          "<p class='hint'>" + esc(emailPromise(o.tool)) +
+          " Order " + esc(o.order_id) + " is your receipt.</p></div>" +
           "<p><a class='btn ghost' href='" + esc(abs(o.status_url)) + "'>Check status →</a></p>";
         return;
       }

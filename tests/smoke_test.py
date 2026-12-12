@@ -267,9 +267,9 @@ def main() -> None:
           (audit_dir / "index.html").is_file() and (audit_dir / "checkout.html").is_file())
     check("audit checkout does not show a monthly suffix for email delivery",
           'tool.billing === "monthly" || tool.delivery === "email"' not in store_js)
-    check("bundle upsell on tool checkouts (JS, not on bundle itself)",
+    check("bundle upsell only on the three tools in the bundle",
           "Get all 3 tools for $39" in store_js
-          and 'tool.id !== "bundle"' in store_js)
+          and '["crypto-invoice-generator", "cron-ping-monitor", "telegram-broadcaster"].indexOf(tool.id)' in store_js)
     check("crypto-guide page exists + linked from every checkout",
           (site / "crypto-guide.html").is_file()
           and 'abs("/crypto-guide.html")' in store_js)
