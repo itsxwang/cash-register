@@ -120,3 +120,17 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   `robots.txt` pointing to it; 359 server pages generated from the 2026-12-11 run.
 - Next: recheck sitemap read status and Pages count in 24–48h. Five requests/day is
   well under the usual quota, so no more indexing requests are needed today.
+
+## 2026-12-12 free invoice tool SEO
+
+- `site/tools/crypto-invoice-generator/app.html` retitled to
+  **"Free Crypto Invoice Generator — BTC, ETH & SOL QR | CiteSignal"**, added a visible
+  `<h1>`, canonical, and matching OG/Twitter tags. Previously it had no H1 and no keyword
+  in the title, so the free lead magnet was not targetable for "crypto invoice generator".
+- Added the app page to `site/sitemap.xml` (now **15** URLs, live).
+- Smoke tests: **97/97 passed**. Commit `ebb6a95` pushed to `main`; gh-pages live bytes
+  match local (`md5 7d801d4e4866de936d221bf9ddc9aaee`).
+- GSC URL Inspection requested for
+  `https://vedanshio.github.io/cash-register/tools/crypto-invoice-generator/app.html` —
+  confirmed **"Indexing requested — URL was added to a priority crawl queue."**
+- Sitemap recheck due after ~09:33Z 2026-12-12 (24h from the last submit).
