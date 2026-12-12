@@ -100,3 +100,23 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   `venture-01-citation-monitor/scripts/publish_site.sh` to publish `site/` to `gh-pages`.
 - Live check 2026-12-11T09:36Z: `digest-2026-W46.html` shows **41** answers analyzed,
   **of 72 attempted · 31 failed (excluded)**; `last-modified` advanced to 09:35Z.
+
+## 2026-12-11 mcp-health property
+
+- Added and verified the URL-prefix property `https://vedanshio.github.io/mcp-health/`
+  using the same HTML token `google9f09114e25b7f264.html`. The file is deployed at
+  `/mcp-health/google9f09114e25b7f264.html` (HTTP 200); keep it live to stay verified.
+- Submitted `https://vedanshio.github.io/mcp-health/sitemap.xml` at ~10:12Z. GSC shows
+  **Submitted Dec 11** and "Sitemap submitted successfully", but the cached row still says
+  **"Couldn't fetch" / 0 discovered pages** — same first-submit pattern as the other properties.
+- URL Inspection requests at ~10:05–10:25Z (all confirmed "Indexing requested" → priority
+  crawl queue):
+  - `/mcp-health/`
+  - `/mcp-health/methodology.html`
+  - `/mcp-health/server/upstash-context7.html`
+  - `/mcp-health/server/chromedevtools-chrome-devtools-mcp.html`
+  - `/mcp-health/server/koala73-worldmonitor.html`
+- Live files verified: `sitemap.xml` HTTP 200 `application/xml` with 360+ URLs and
+  `robots.txt` pointing to it; 359 server pages generated from the 2026-12-11 run.
+- Next: recheck sitemap read status and Pages count in 24–48h. Five requests/day is
+  well under the usual quota, so no more indexing requests are needed today.
