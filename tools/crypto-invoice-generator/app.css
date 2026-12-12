@@ -1,6 +1,7 @@
 /* Invoice Generator — app chrome + print rules. Invoice styles themselves
    live in app.js (INVOICE_CSS) so the exported standalone HTML is identical. */
 .appbar { margin: 22px 0 12px; }
+.appbar .app-title { font-size: 1.45rem; line-height: 1.2; margin: 0 0 6px; }
 .appbar .row { gap: 10px; flex-wrap: wrap; }
 .appbar .hint { margin-top: 10px; }
 .app-layout { display: grid; grid-template-columns: minmax(320px, 420px) 1fr; gap: 24px; align-items: start; min-width: 0; }
