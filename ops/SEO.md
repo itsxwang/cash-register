@@ -134,3 +134,14 @@ Verified via HTML file `site/google9f09114e25b7f264.html` (already committed; do
   `https://vedanshio.github.io/cash-register/tools/crypto-invoice-generator/app.html` —
   confirmed **"Indexing requested — URL was added to a priority crawl queue."**
 - Sitemap recheck due after ~09:33Z 2026-12-12 (24h from the last submit).
+
+## 2026-12-12 IndexNow resubmission
+
+- Resubmitted the two materially changed URLs with the existing key
+  `f1716ad68b7543aaad3fb5183d77e8a5`:
+  - `/cash-register/tools/crypto-invoice-generator/app.html` (new in sitemap, retitled + H1)
+  - `/cash-register/tools/agency-audit-white-label/` (proof strip + pricing links)
+- IndexNow response: **HTTP 200**. Per guidance, unchanged URLs were not resubmitted.
+- White-label landing now shows **"40 agencies audited since November 2026 · 37 were named zero
+  times"**, links the **$49 one-time self-audit** as a lower tier, and links the real anonymized
+  W47 report as an immediate sample.
